@@ -1,0 +1,1987 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mustafa Kemal Atatürk (1881 - 1938) | Hayatı, Devrimleri ve Mirası</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Cinzel / Playfair Display / Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome İkonları -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            950: '#070b14',
+                            900: '#0b1120',
+                            800: '#131c31',
+                            700: '#1e293b',
+                        },
+                        gold: {
+                            300: '#f3d999',
+                            400: '#e2be6b',
+                            500: '#d4af37',
+                            600: '#b38b24',
+                        },
+                        cream: {
+                            50: '#fcfbf7',
+                            100: '#f5efe2',
+                            200: '#ebe3cf',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        display: ['"Cinzel"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Özel Kaydırma Çubuğu */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #070b14;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #b38b24;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d4af37;
+        }
+
+        /* Tarihsel Fotoğraf Efekti */
+        .historical-photo {
+            filter: grayscale(80%) contrast(112%) sepia(14%);
+            transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .group:hover .historical-photo,
+        .historical-photo:hover {
+            filter: grayscale(10%) contrast(105%) sepia(4%);
+            transform: scale(1.03);
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #f3d999 0%, #d4af37 50%, #e2be6b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-overlay {
+            background: radial-gradient(circle at 70% 35%, rgba(19, 28, 49, 0.45) 0%, rgba(7, 11, 20, 0.92) 70%, #070b14 100%);
+        }
+
+        /* Sayfa İçi Giriş ve Keyframe Animasyonları */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-7px); }
+        }
+
+        @keyframes pulseGold {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.25); }
+            50% { box-shadow: 0 0 24px 2px rgba(212, 175, 55, 0.18); }
+        }
+
+        .animate-float-slow {
+            animation: floatSlow 5s ease-in-out infinite;
+        }
+
+        .animate-pulse-gold {
+            animation: pulseGold 3.4s ease-in-out infinite;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px) scale(0.99);
+            transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        /* Çentikli Açılır/Kapanır Detay Paneli Animasyonu */
+        .detail-drawer {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.42s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+            opacity: 0;
+        }
+        .detail-drawer.open {
+            grid-template-rows: 1fr;
+            opacity: 1;
+        }
+        .detail-drawer-inner {
+            overflow: hidden;
+        }
+
+        /* Akıllı Tahta Büyük Dokunmatik Buton Standardı */
+        .smartboard-btn {
+            min-height: 50px;
+            touch-action: manipulation;
+        }
+    </style>
+</head>
+<body class="bg-navy-950 text-cream-100 font-sans antialiased selection:bg-gold-500 selection:text-navy-950 overflow-x-hidden">
+
+    <!-- ÜST SABİT AKILLI TAHTA NAVİGASYON ARAÇ ÇUBUĞU -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-navy-950/95 backdrop-blur-md border-b-2 border-gold-500/35 shadow-xl">
+        <!-- Üst İthaf ve Yapımcı Şeridi -->
+        <div class="bg-gradient-to-r from-navy-950 via-navy-900 to-navy-950 border-b border-gold-500/25 px-3 sm:px-6 lg:px-8 py-1.5">
+            <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1.5 text-xs sm:text-sm">
+                <span class="text-gold-300/90 font-medium tracking-wide hidden md:inline-flex items-center gap-2">
+                    <i class="fa-solid fa-landmark text-gold-400"></i>
+                    <span>Türkiye Cumhuriyeti'nin Kurucusu Ulu Önder Gazi Mustafa Kemal Atatürk Anısına</span>
+                </span>
+                <!-- Sağ Üst Altın Çerçeveli Yapımcı & İthaf Kutusu -->
+                <div class="ml-auto flex flex-wrap items-center justify-center sm:justify-end gap-2 bg-navy-800/95 border-2 border-gold-500 rounded-xl px-3.5 py-1 shadow-md">
+                    <span class="font-bold text-gold-300 flex items-center gap-1.5">
+                        <i class="fa-solid fa-user-pen text-gold-400"></i>
+                        <span>Yapımcı: Umut Ege</span>
+                    </span>
+                    <span class="text-gold-500/70 hidden sm:inline">|</span>
+                    <span class="text-cream-50 font-medium italic">
+                        "Saygıdeğer Seval Öğretmenim içindir ve Ulu Önder Gazi Mustafa Kemal Atatürk'ü anmak içindir."
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 gap-2">
+                <!-- Sol Üst 3 Çizgi (☰) Menü Butonu + Logo -->
+                <div class="flex items-center gap-3 shrink-0">
+                    <button id="open-drawer-btn" aria-label="Menü ve Eski Sınavlar" class="smartboard-btn px-3.5 rounded-xl bg-navy-900 border-2 border-gold-500/50 text-gold-300 hover:bg-gold-500 hover:text-navy-950 transition-all flex items-center gap-2 font-bold shadow-md">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                        <span class="hidden sm:inline text-sm">Menü</span>
+                    </button>
+
+                    <a href="#baslangic" class="flex items-center space-x-2.5 group">
+                        <div class="w-11 h-11 rounded-full border-2 border-gold-500/70 flex items-center justify-center bg-navy-900 group-hover:border-gold-400 transition-colors">
+                            <i class="fa-solid fa-star-and-crescent text-gold-400 text-lg"></i>
+                        </div>
+                        <div>
+                            <span class="font-display font-bold text-lg sm:text-xl tracking-wider text-cream-50 block leading-none">ATATÜRK</span>
+                            <span class="text-xs tracking-[0.2em] text-gold-400 uppercase font-semibold">1881 — 1938</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Masaüstü / Geniş Tahta Hızlı Bağlantılar -->
+                <nav class="hidden xl:flex items-center space-x-5">
+                    <a href="#zaman-cizelgesi" class="text-sm font-semibold text-cream-100 hover:text-gold-400 transition-colors">Kronoloji</a>
+                    <a href="#galeri" class="text-sm font-semibold text-cream-100 hover:text-gold-400 transition-colors">Galeri</a>
+                    <a href="#ilkeler" class="text-sm font-semibold text-cream-100 hover:text-gold-400 transition-colors">İlkeler & İnkılaplar</a>
+                    <a href="#sozleri" class="text-sm font-semibold text-cream-100 hover:text-gold-400 transition-colors">Sözler</a>
+                    <a href="#sinav-bolumu" class="text-sm font-bold text-gold-300 hover:text-gold-400 transition-colors">Sınav (5x20)</a>
+                </nav>
+
+                <!-- Akıllı Tahta Hızlı Kontrolleri (Slayt Modu, A+/A-, Tam Ekran) -->
+                <div class="flex items-center gap-2">
+                    <button id="open-slide-mode-btn" class="smartboard-btn px-4 py-2.5 rounded-xl bg-gradient-to-r from-gold-600 to-gold-500 text-navy-950 font-bold text-sm hover:from-gold-500 hover:to-gold-400 transition-all shadow-lg shadow-gold-500/20 flex items-center gap-2">
+                        <i class="fa-solid fa-chalkboard-user text-base"></i>
+                        <span>Slayt Modu</span>
+                    </button>
+
+                    <div class="hidden sm:flex items-center bg-navy-900 border border-gold-500/35 rounded-xl overflow-hidden">
+                        <button id="font-dec-btn" title="Yazıyı Küçült" aria-label="Yazıyı Küçült" class="smartboard-btn px-3 text-cream-100 hover:bg-navy-800 hover:text-gold-400 font-bold text-sm border-r border-gold-500/20">
+                            A-
+                        </button>
+                        <button id="font-inc-btn" title="Yazıyı Büyüt" aria-label="Yazıyı Büyüt" class="smartboard-btn px-3 text-cream-100 hover:bg-navy-800 hover:text-gold-400 font-bold text-base">
+                            A+
+                        </button>
+                    </div>
+
+                    <button id="fullscreen-btn" title="Tam Ekran Aç/Kapat" aria-label="Tam Ekran" class="smartboard-btn px-3.5 rounded-xl bg-navy-900 border border-gold-500/35 text-gold-300 hover:bg-navy-800 hover:text-gold-400 transition-colors flex items-center gap-1.5">
+                        <i class="fa-solid fa-expand text-base" id="fullscreen-icon"></i>
+                        <span class="hidden md:inline text-xs font-semibold">Tam Ekran</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SOL ÜST 3 ÇİZGİ (☰) ÇEKME MENÜ (DRAWER) -->
+    <div id="drawer-backdrop" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm transition-opacity"></div>
+    <aside id="side-drawer" class="fixed top-0 left-0 bottom-0 z-50 w-80 sm:w-96 max-w-[90vw] bg-navy-900 border-r-2 border-gold-500/50 shadow-2xl transform -translate-x-full transition-transform duration-300 ease-out flex flex-col justify-between overflow-y-auto">
+        <div>
+            <div class="p-6 border-b border-gold-500/25 flex items-center justify-between bg-navy-950/70">
+                <div>
+                    <span class="font-display text-gold-400 font-bold text-base tracking-wider block">AKILLI TAHTA MENÜSÜ</span>
+                    <span class="text-xs text-cream-200/75">Yapımcı: Umut Ege</span>
+                </div>
+                <button id="close-drawer-btn" aria-label="Menüyü Kapat" class="w-11 h-11 rounded-xl bg-navy-800 border border-gold-500/30 text-cream-100 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <div class="p-4 space-y-2">
+                <a href="#zaman-cizelgesi" class="drawer-nav-link flex items-center gap-3 px-4 py-3.5 rounded-xl text-cream-100 hover:bg-navy-800 hover:text-gold-400 font-semibold transition-colors">
+                    <i class="fa-solid fa-timeline text-gold-400 w-5 text-center"></i>
+                    <span>Kronolojik Dönemler (1881–1938)</span>
+                </a>
+                <a href="#galeri" class="drawer-nav-link flex items-center gap-3 px-4 py-3.5 rounded-xl text-cream-100 hover:bg-navy-800 hover:text-gold-400 font-semibold transition-colors">
+                    <i class="fa-solid fa-images text-gold-400 w-5 text-center"></i>
+                    <span>Fotoğraf Galerisi</span>
+                </a>
+                <a href="#ilkeler" class="drawer-nav-link flex items-center gap-3 px-4 py-3.5 rounded-xl text-cream-100 hover:bg-navy-800 hover:text-gold-400 font-semibold transition-colors">
+                    <i class="fa-solid fa-landmark text-gold-400 w-5 text-center"></i>
+                    <span>İlkeler ve İnkılaplar</span>
+                </a>
+                <a href="#sozleri" class="drawer-nav-link flex items-center gap-3 px-4 py-3.5 rounded-xl text-cream-100 hover:bg-navy-800 hover:text-gold-400 font-semibold transition-colors">
+                    <i class="fa-solid fa-quote-left text-gold-400 w-5 text-center"></i>
+                    <span>Unutulmaz Sözleri</span>
+                </a>
+
+                <div class="pt-3 mt-3 border-t border-gold-500/20 space-y-2">
+                    <button id="drawer-start-quiz-btn" class="smartboard-btn w-full flex items-center gap-3 px-4 py-3.5 rounded-xl bg-gradient-to-r from-gold-600 to-gold-500 text-navy-950 font-bold shadow-md hover:from-gold-500 hover:to-gold-400 transition-all">
+                        <i class="fa-solid fa-file-pen w-5 text-center"></i>
+                        <span>Yeni Sınava Başla (5 Soru / 100 Puan)</span>
+                    </button>
+
+                    <button id="drawer-past-exams-btn" class="smartboard-btn w-full flex items-center justify-between px-4 py-3.5 rounded-xl bg-navy-800 border-2 border-gold-500/40 text-gold-300 hover:bg-navy-700 font-bold transition-all">
+                        <span class="flex items-center gap-3">
+                            <i class="fa-solid fa-clock-rotate-left text-gold-400 w-5 text-center"></i>
+                            <span>Eski Sınavlarım</span>
+                        </span>
+                        <span id="drawer-exam-count" class="px-2.5 py-0.5 rounded-full bg-gold-500/20 border border-gold-400/40 text-xs font-mono">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="p-5 bg-navy-950/90 border-t border-gold-500/25 text-xs text-cream-200/80 italic leading-relaxed">
+            "Saygıdeğer Seval Öğretmenim içindir ve Ulu Önder Gazi Mustafa Kemal Atatürk'ü anmak içindir."
+        </div>
+    </aside>
+
+    <!-- 1. HERO BÖLÜMÜ -->
+    <section id="baslangic" class="relative min-h-screen flex items-center pt-32 sm:pt-36 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Ataturk1930s.jpg?width=1200"
+                alt="Mustafa Kemal Atatürk Portresi"
+                class="w-full h-full object-cover object-top opacity-30 scale-105"
+                onerror="this.style.display='none'"
+            >
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left reveal active">
+                    <div class="inline-flex items-center space-x-2 px-4 py-2 rounded-full bg-navy-800/90 border border-gold-500/45 text-gold-400 text-sm tracking-wider uppercase font-semibold animate-pulse-gold">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <span>Akıllı Tahta İnteraktif Tarih Sunumu</span>
+                    </div>
+
+                    <h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-cream-50 leading-tight">
+                        Mustafa Kemal <br>
+                        <span class="gold-gradient-text">ATATÜRK</span>
+                    </h1>
+
+                    <p class="font-serif text-2xl sm:text-3xl text-gold-300 tracking-widest font-semibold">
+                        1881 — 1938
+                    </p>
+
+                    <blockquote class="border-l-4 border-gold-500 pl-5 py-2 my-6 text-left max-w-2xl mx-auto lg:mx-0 bg-navy-900/55 rounded-r-xl pr-4">
+                        <p class="font-serif italic text-lg sm:text-2xl text-cream-50 leading-relaxed">
+                            "Benim naçiz vücudum elbet bir gün toprak olacaktır, ancak Türkiye Cumhuriyeti ilelebet payidar kalacaktır."
+                        </p>
+                    </blockquote>
+
+                    <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <button onclick="openSlideMode(0)" class="smartboard-btn w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-gold-600 to-gold-500 text-navy-950 font-bold text-base tracking-wide uppercase hover:from-gold-500 hover:to-gold-400 transition-all shadow-lg shadow-gold-500/25 flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-play"></i>
+                            <span>Slayt Sunumunu Başlat</span>
+                        </button>
+                        <a href="#zaman-cizelgesi" class="smartboard-btn w-full sm:w-auto px-8 py-4 rounded-xl bg-navy-800/90 border-2 border-gold-500/50 text-cream-50 font-semibold text-base tracking-wide uppercase hover:bg-navy-800 hover:border-gold-400 transition-all flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-calendar-days text-gold-400"></i>
+                            <span>Tarihlerle Kronoloji</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 flex justify-center reveal active">
+                    <div class="relative w-72 sm:w-80 md:w-96 group animate-float-slow">
+                        <div class="absolute -inset-3 rounded-2xl border border-gold-500/40 transform rotate-3 transition-transform duration-500 group-hover:rotate-1"></div>
+                        <div class="relative rounded-2xl overflow-hidden bg-navy-900 border-2 border-gold-500/45 shadow-2xl">
+                            <img
+                                src="https://commons.wikimedia.org/wiki/Special:FilePath/Ataturk1930s.jpg?width=800"
+                                alt="Gazi Mustafa Kemal Atatürk"
+                                class="w-full h-[380px] sm:h-[440px] object-cover object-top historical-photo"
+                                onerror="handleImageFallback(this, 'Mustafa Kemal Atatürk (1881-1938)')"
+                            >
+                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-navy-950 via-navy-950/90 to-transparent p-6 text-center">
+                                <svg viewBox="0 0 300 95" class="w-44 h-14 mx-auto text-gold-400 fill-none stroke-current" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M25,70 C35,35 45,20 50,20 C54,20 48,55 52,65 C56,72 68,40 74,38 C78,37 75,65 82,66 C90,67 105,45 112,48 C117,50 112,66 120,65 C128,64 138,48 145,50 C150,52 146,65 155,64 C168,62 195,22 208,18 C215,16 198,64 206,66 C214,68 232,50 242,52 C249,54 245,65 256,63 C265,61 275,54 282,53" />
+                                    <path d="M18,78 C95,72 195,70 285,76" stroke-width="1.6" opacity="0.85" />
+                                </svg>
+                                <p class="text-sm text-cream-100 tracking-widest uppercase mt-1 font-semibold">Gazi Mustafa Kemal Atatürk</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. KRONOLOJİK ZAMAN ÇİZELGESİ (VARSAYILAN KAPALI DETAY ÇENTİĞİ İLE) -->
+    <section id="zaman-cizelgesi" class="py-20 md:py-28 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-4xl mx-auto mb-12 reveal">
+                <span class="text-gold-400 text-sm font-bold tracking-[0.25em] uppercase">1881'den 1938'e Adım Adım Tarih</span>
+                <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-cream-50 mt-3">
+                    Tarihlerle Mustafa Kemal Atatürk'ün Hayatı
+                </h2>
+                <p class="text-cream-100/85 mt-4 text-base sm:text-lg">
+                    Kısa özetler açık gelir; her kartın altındaki <strong class="text-gold-300">çentik butonuna</strong> dokunarak detaylı açıklamayı, kaynak bağlantılarını ve Atatürk'ün okul/eğitim sözünü açabilirsin.
+                </p>
+                <div class="w-28 h-1 bg-gradient-to-r from-transparent via-gold-500 to-transparent mx-auto mt-6"></div>
+            </div>
+
+            <!-- Dönem Filtre Butonları -->
+            <div class="flex flex-wrap items-center justify-center gap-3 mb-14 reveal" id="timeline-filters">
+                <button data-filter="all" class="filter-btn smartboard-btn active px-6 py-3 rounded-xl text-sm sm:text-base font-bold bg-gold-500 text-navy-950 transition-all shadow-md">
+                    Tüm Dönemler (9 Tarih)
+                </button>
+                <button data-filter="erken" class="filter-btn smartboard-btn px-6 py-3 rounded-xl text-sm sm:text-base font-semibold bg-navy-800 text-cream-100 border border-gold-500/30 hover:border-gold-500/70 transition-all">
+                    Çocukluk & Askeri Okullar (1881-1905)
+                </button>
+                <button data-filter="cephe" class="filter-btn smartboard-btn px-6 py-3 rounded-xl text-sm sm:text-base font-semibold bg-navy-800 text-cream-100 border border-gold-500/30 hover:border-gold-500/70 transition-all">
+                    Çanakkale & Milli Mücadele (1915-1922)
+                </button>
+                <button data-filter="cumhuriyet" class="filter-btn smartboard-btn px-6 py-3 rounded-xl text-sm sm:text-base font-semibold bg-navy-800 text-cream-100 border border-gold-500/30 hover:border-gold-500/70 transition-all">
+                    Cumhuriyet, Devrimler & Anıtkabir (1923-1938)
+                </button>
+            </div>
+
+            <!-- Zaman Çizelgesi Kartları -->
+            <div id="timeline-container" class="space-y-10 md:space-y-14"></div>
+
+            <!-- Kronoloji Sonu: Sınava Geçiş Kartı -->
+            <div class="mt-16 bg-gradient-to-br from-navy-800 via-navy-900 to-navy-950 border-2 border-gold-500/50 rounded-3xl p-7 sm:p-10 text-center shadow-2xl reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-500/15 border border-gold-400/40 text-gold-300 text-xs sm:text-sm font-bold uppercase tracking-wider mb-3">
+                    <i class="fa-solid fa-award"></i>
+                    <span>Kronoloji Tamamlandı • Değerlendirme Sınavı</span>
+                </div>
+                <h3 class="font-serif text-2xl sm:text-4xl font-bold text-cream-50">
+                    Bilgini Test Et: 5 Soruluk Atatürk Sınavı (100 Puan)
+                </h3>
+                <p class="text-cream-100/85 max-w-2xl mx-auto mt-3 text-sm sm:text-base leading-relaxed">
+                    Her soru <strong>20 puan</strong> değerindedir. 120 soruluk geniş havuzdan her denemede farklı 5 soru seçilir; tüm soruları bilen <strong>"Örnek Atatürkçü"</strong>, 4 soruyu bilen ise <strong>"Güçlü Cumhuriyet Yolcusu"</strong> unvanını alır.
+                </p>
+                <div class="mt-6 flex flex-wrap items-center justify-center gap-4">
+                    <button onclick="openQuizModal()" class="smartboard-btn px-8 py-4 rounded-xl bg-gradient-to-r from-gold-600 to-gold-500 text-navy-950 font-bold text-base hover:from-gold-500 hover:to-gold-400 transition-all shadow-lg shadow-gold-500/25 flex items-center gap-2.5">
+                        <i class="fa-solid fa-pen-to-square text-lg"></i>
+                        <span>Sınava Başla (5 Soru x 20 Puan)</span>
+                    </button>
+                    <button onclick="openPastExamsModal()" class="smartboard-btn px-7 py-4 rounded-xl bg-navy-800 border-2 border-gold-500/45 text-gold-300 hover:bg-navy-700 font-bold text-base transition-all flex items-center gap-2.5">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        <span>Eski Sınavlarım</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. FOTOĞRAF GALERİSİ -->
+    <section id="galeri" class="py-20 md:py-28 bg-navy-900/70 border-y border-gold-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                <span class="text-gold-400 text-sm font-bold tracking-[0.25em] uppercase">Tarihe Tanıklık Eden Kareler</span>
+                <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-cream-50 mt-3">
+                    Tarihleriyle Fotoğraf Galerisi
+                </h2>
+                <p class="text-cream-100/80 mt-4 text-base sm:text-lg">
+                    Tam ekran incelemek istediğin tarihi fotoğrafın üzerine dokun.
+                </p>
+                <div class="w-24 h-1 bg-gradient-to-r from-transparent via-gold-500 to-transparent mx-auto mt-6"></div>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-3 mb-12 reveal" id="gallery-filters">
+                <button data-cat="all" class="gal-btn smartboard-btn active px-6 py-3 rounded-xl text-sm font-bold bg-gold-500 text-navy-950 transition-all">Tümü</button>
+                <button data-cat="cephe" class="gal-btn smartboard-btn px-6 py-3 rounded-xl text-sm font-semibold bg-navy-800 text-cream-100 border border-gold-500/30 hover:border-gold-500/60 transition-all">Cephede & Askeri</button>
+                <button data-cat="devlet" class="gal-btn smartboard-btn px-6 py-3 rounded-xl text-sm font-semibold bg-navy-800 text-cream-100 border border-gold-500/30 hover:border-gold-500/60 transition-all">Meclis & Devlet</button>
+                <button data-cat="egitim" class="gal-btn smartboard-btn px-6 py-3 rounded-xl text-sm font-semibold bg-navy-800 text-cream-100 border border-gold-500/30 hover:border-gold-500/60 transition-all">Eğitim & Halkın Arasında</button>
+            </div>
+
+            <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 reveal"></div>
+        </div>
+    </section>
+
+    <!-- 4. İLKE VE İNKILAPLAR -->
+    <section id="ilkeler" class="py-20 md:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase">Çağdaş Türkiye'nin Temel Taşları</span>
+                <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-cream-50 mt-3">
+                    Atatürk İlke ve İnkılapları
+                </h2>
+                <div class="w-24 h-0.5 bg-gradient-to-r from-transparent via-gold-500 to-transparent mx-auto mt-6"></div>
+            </div>
+
+            <div id="principles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 reveal"></div>
+
+            <div class="mt-16 bg-navy-900/90 border border-gold-500/25 rounded-2xl p-6 sm:p-10 reveal">
+                <h3 class="font-serif text-2xl font-semibold text-gold-400 mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-scroll"></i>
+                    <span>Tarihi Dönüm Noktası Olan Başlıca İnkılaplar</span>
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+                    <div class="p-4 rounded-xl bg-navy-800/70 border border-gold-500/15 hover:border-gold-500/45 transition-colors">
+                        <span class="text-gold-400 font-bold block mb-1">1 Kasım 1922</span>
+                        <span class="text-cream-100 font-medium">Saltanatın Kaldırılması</span>
+                    </div>
+                    <div class="p-4 rounded-xl bg-navy-800/70 border border-gold-500/15 hover:border-gold-500/45 transition-colors">
+                        <span class="text-gold-400 font-bold block mb-1">29 Ekim 1923</span>
+                        <span class="text-cream-100 font-medium">Cumhuriyetin İlanı</span>
+                    </div>
+                    <div class="p-4 rounded-xl bg-navy-800/70 border border-gold-500/15 hover:border-gold-500/45 transition-colors">
+                        <span class="text-gold-400 font-bold block mb-1">3 Mart 1924</span>
+                        <span class="text-cream-100 font-medium">Tevhid-i Tedrisat Kanunu</span>
+                    </div>
+                    <div class="p-4 rounded-xl bg-navy-800/70 border border-gold-500/15 hover:border-gold-500/45 transition-colors">
+                        <span class="text-gold-400 font-bold block mb-1">17 Şubat 1926</span>
+                        <span class="text-cream-100 font-medium">Türk Medeni Kanunu</span>
+                    </div>
+                    <div class="p-4 rounded-xl bg-navy-800/70 border border-gold-500/15 hover:border-gold-500/45 transition-colors">
+                        <span class="text-gold-400 font-bold block mb-1">1 Kasım 1928</span>
+                        <span class="text-cream-100 font-medium">Yeni Türk Harflerinin Kabulü</span>
+                    </div>
+                    <div class="p-4 rounded-xl bg-navy-800/70 border border-gold-500/15 hover:border-gold-500/45 transition-colors">
+                        <span class="text-gold-400 font-bold block mb-1">1931 - 1932</span>
+                        <span class="text-cream-100 font-medium">TTK ve TDK'nın Kuruluşu</span>
+                    </div>
+                    <div class="p-4 rounded-xl bg-navy-800/70 border border-gold-500/15 hover:border-gold-500/45 transition-colors">
+                        <span class="text-gold-400 font-bold block mb-1">21 Haziran 1934</span>
+                        <span class="text-cream-100 font-medium">Soyadı Kanunu</span>
+                    </div>
+                    <div class="p-4 rounded-xl bg-navy-800/70 border border-gold-500/15 hover:border-gold-500/45 transition-colors">
+                        <span class="text-gold-400 font-bold block mb-1">5 Aralık 1934</span>
+                        <span class="text-cream-100 font-medium">Kadınlara Seçme ve Seçilme Hakkı</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. UNUTULMAZ SÖZLERİ -->
+    <section id="sozleri" class="py-20 md:py-28 bg-gradient-to-b from-navy-900 to-navy-950 border-t border-gold-500/20">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="text-center mb-12">
+                <span class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase">Fikirleri Yol Göstericimizdir</span>
+                <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-cream-50 mt-3">
+                    Unutulmaz Sözleri
+                </h2>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-2 mb-8" id="quote-categories">
+                <button data-qcat="all" class="qcat-btn active px-4 py-2 rounded-full text-xs font-bold bg-gold-500 text-navy-950 transition-all">Tümü</button>
+                <button data-qcat="bilim" class="qcat-btn px-4 py-2 rounded-full text-xs font-medium bg-navy-800 text-cream-200 border border-gold-500/25 hover:border-gold-500/60 transition-all">Bilim & Eğitim</button>
+                <button data-qcat="cumhuriyet" class="qcat-btn px-4 py-2 rounded-full text-xs font-medium bg-navy-800 text-cream-200 border border-gold-500/25 hover:border-gold-500/60 transition-all">Cumhuriyet & Özgürlük</button>
+                <button data-qcat="genclik" class="qcat-btn px-4 py-2 rounded-full text-xs font-medium bg-navy-800 text-cream-200 border border-gold-500/25 hover:border-gold-500/60 transition-all">Gençlik & Gelecek</button>
+                <button data-qcat="baris" class="qcat-btn px-4 py-2 rounded-full text-xs font-medium bg-navy-800 text-cream-200 border border-gold-500/25 hover:border-gold-500/60 transition-all">Barış & Tarih</button>
+            </div>
+
+            <div class="relative bg-navy-800/60 border border-gold-500/30 rounded-3xl p-8 sm:p-12 md:p-16 text-center shadow-2xl">
+                <i class="fa-solid fa-quote-left text-4xl sm:text-5xl text-gold-500/25 mb-6 block"></i>
+
+                <div class="min-h-[140px] sm:min-h-[120px] flex flex-col justify-center items-center">
+                    <p id="quote-text" class="font-serif italic text-xl sm:text-2xl md:text-3xl text-cream-50 leading-relaxed transition-opacity duration-300"></p>
+                    <span id="quote-context" class="mt-5 text-xs sm:text-sm uppercase tracking-[0.2em] text-gold-400 font-medium"></span>
+                </div>
+
+                <div class="mt-10 pt-6 border-t border-gold-500/15 flex flex-wrap items-center justify-between gap-4">
+                    <div class="flex items-center space-x-2">
+                        <button id="prev-quote" aria-label="Önceki Söz" class="p-3 rounded-xl bg-navy-900 border border-gold-500/30 text-cream-100 hover:bg-gold-500 hover:text-navy-950 transition-all">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+                        <button id="next-quote" aria-label="Sonraki Söz" class="p-3 rounded-xl bg-navy-900 border border-gold-500/30 text-cream-100 hover:bg-gold-500 hover:text-navy-950 transition-all">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <span id="quote-counter" class="text-xs text-cream-200/60 font-mono">1 / 8</span>
+
+                    <button id="copy-quote-btn" class="px-4 py-2.5 rounded-xl bg-navy-900 border border-gold-500/30 text-xs font-medium text-gold-300 hover:bg-gold-500/10 transition-all flex items-center gap-2">
+                        <i class="fa-regular fa-copy"></i>
+                        <span id="copy-quote-label">Sözü Kopyala</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SAYFA İÇİ SINAV BÖLÜMÜ (5 SORU x 20 PUAN = 100 PUAN) -->
+    <section id="sinav-bolumu" class="py-20 md:py-24 bg-navy-900/80 border-t border-gold-500/25">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="bg-navy-950/90 border-2 border-gold-500/40 rounded-3xl p-6 sm:p-10 shadow-2xl">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-gold-500/20 pb-6">
+                    <div>
+                        <span class="text-gold-400 text-xs font-bold tracking-[0.22em] uppercase">120 Soruluk Geniş Havuz • Her Soru 20 Puan</span>
+                        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-cream-50 mt-1">
+                            Atatürk Değerlendirme Sınavı
+                        </h2>
+                    </div>
+                    <div class="flex flex-wrap gap-3">
+                        <button onclick="openQuizModal()" class="smartboard-btn px-5 py-3 rounded-xl bg-gold-500 text-navy-950 font-bold text-sm hover:bg-gold-400 transition-colors flex items-center gap-2">
+                            <i class="fa-solid fa-play"></i>
+                            <span>Tam Ekran Sınav Penceresi</span>
+                        </button>
+                        <button onclick="openPastExamsModal()" class="smartboard-btn px-5 py-3 rounded-xl bg-navy-800 border border-gold-500/40 text-gold-300 font-bold text-sm hover:bg-navy-700 transition-colors flex items-center gap-2">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                            <span>Eski Sınavlarım (<span id="inline-exam-count">0</span>)</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="inline-quiz-host" class="mt-6">
+                    <!-- JS ile aktif sınav veya sonuç ekranı yerleştirilir -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER (ALT BİLGİ & İTHAF KARTI) -->
+    <footer class="bg-navy-950 border-t-2 border-gold-500/35 py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+            <div class="w-12 h-12 rounded-full border border-gold-500/40 flex items-center justify-center mx-auto mb-4 bg-navy-900">
+                <i class="fa-solid fa-star-and-crescent text-gold-400"></i>
+            </div>
+            <p class="font-display text-xl text-cream-50 tracking-wider">GAZİ MUSTAFA KEMAL ATATÜRK</p>
+            <p class="font-serif italic text-cream-200/80 text-base mt-2 max-w-2xl mx-auto">
+                "Beni görmek demek mutlaka yüzümü görmek değildir. Benim fikirlerimi, benim duygularımı anlıyorsanız ve hissediyorsanız bu kafidir."
+            </p>
+
+            <div class="mt-8 max-w-3xl mx-auto bg-navy-900/95 border-2 border-gold-500 rounded-2xl p-6 shadow-xl">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-500/15 border border-gold-400/50 text-gold-300 font-bold text-sm sm:text-base mb-3">
+                    <i class="fa-solid fa-user-pen text-gold-400"></i>
+                    <span>Yapımcı: Umut Ege</span>
+                </div>
+                <p class="font-serif text-lg sm:text-xl text-cream-50 font-semibold leading-relaxed">
+                    "Saygıdeğer Seval Öğretmenim içindir ve Ulu Önder Gazi Mustafa Kemal Atatürk'ü anmak içindir."
+                </p>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-navy-800 text-xs sm:text-sm text-cream-200/60">
+                Saygı, sevgi ve minnetle anıyoruz. | 1881 — ∞
+            </div>
+        </div>
+    </footer>
+
+    <!-- AKILLI TAHTA TAM EKRAN SLAYT MODU -->
+    <div id="slide-mode-modal" class="fixed inset-0 z-50 hidden bg-navy-950 flex flex-col justify-between overflow-y-auto">
+        <div class="bg-navy-900 border-b-2 border-gold-500/35 px-4 sm:px-8 py-3.5 flex flex-wrap items-center justify-between gap-3 shrink-0">
+            <div class="flex items-center gap-3">
+                <span class="px-4 py-1.5 rounded-lg bg-gold-500 text-navy-950 font-display font-bold text-sm">
+                    <i class="fa-solid fa-chalkboard-user mr-2"></i>AKILLI TAHTA SUNUMU
+                </span>
+                <span id="slide-step-badge" class="text-gold-300 font-mono text-base font-bold">1 / 9</span>
+            </div>
+
+            <div class="bg-navy-800/90 border border-gold-500/50 rounded-xl px-3.5 py-1.5 text-xs sm:text-sm flex flex-wrap items-center gap-2">
+                <span class="font-bold text-gold-300"><i class="fa-solid fa-user-pen mr-1"></i>Yapımcı: Umut Ege</span>
+                <span class="text-gold-500/50 hidden md:inline">|</span>
+                <span class="text-cream-100 italic hidden sm:inline">Saygıdeğer Seval Öğretmenim içindir ve Atatürk'ü anmak içindir.</span>
+            </div>
+
+            <button id="close-slide-mode" class="smartboard-btn px-4 py-2 rounded-xl bg-red-950/80 border-2 border-red-500/50 text-red-200 hover:bg-red-800 hover:text-white font-bold text-sm flex items-center gap-2 transition-colors">
+                <i class="fa-solid fa-xmark text-lg"></i>
+                <span>Sunumu Kapat</span>
+            </button>
+        </div>
+
+        <div id="slide-dots" class="bg-navy-950/90 border-b border-gold-500/20 px-4 py-2.5 flex flex-wrap items-center justify-center gap-2 shrink-0"></div>
+
+        <div class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-8 py-6 flex items-center">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start w-full">
+                <div class="lg:col-span-5 lg:sticky lg:top-4">
+                    <div class="rounded-2xl overflow-hidden border-2 border-gold-500/50 bg-navy-900 shadow-2xl">
+                        <div class="relative aspect-[4/3] bg-black flex items-center justify-center">
+                            <img id="slide-img" src="" alt="" class="w-full h-full object-contain">
+                            <span id="slide-year-overlay" class="absolute top-3 left-3 px-4 py-1.5 rounded-xl bg-navy-950/90 border-2 border-gold-400 text-gold-300 font-display font-bold text-lg shadow-lg"></span>
+                        </div>
+                        <div class="px-4 py-3 bg-navy-950 border-t border-gold-500/25 flex items-center justify-between text-xs sm:text-sm text-cream-100 font-medium">
+                            <span id="slide-img-caption"></span>
+                            <span class="text-gold-400 font-semibold">Tarihi Arşiv</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-5">
+                    <div class="flex flex-wrap items-center gap-3">
+                        <span id="slide-year-badge" class="inline-block px-4 py-1.5 rounded-full bg-gold-500/20 border border-gold-400/50 text-gold-300 font-display font-bold text-lg tracking-wider"></span>
+                        <span id="slide-subtitle" class="text-gold-300 text-base font-semibold"></span>
+                    </div>
+
+                    <h2 id="slide-title" class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-cream-50 leading-tight"></h2>
+
+                    <!-- Kısa Özet (Açık Gelir) -->
+                    <div class="bg-navy-900/95 border-l-4 border-gold-400 rounded-r-2xl p-5 shadow-lg">
+                        <span class="text-xs uppercase tracking-widest text-gold-400 font-bold block mb-1.5">Kısa Özet</span>
+                        <p id="slide-short-desc" class="text-cream-50 text-base sm:text-lg leading-relaxed font-medium"></p>
+                    </div>
+
+                    <!-- Tek Çentikle Varsayılan Kapalı Detay Çekmecesi -->
+                    <div class="bg-navy-900/80 border border-gold-500/35 rounded-2xl overflow-hidden shadow-lg">
+                        <button id="slide-detail-toggle" type="button" aria-expanded="false" class="smartboard-btn w-full px-5 py-4 flex items-center justify-between gap-3 text-left bg-navy-800/70 hover:bg-navy-800 transition-colors">
+                            <span class="font-bold text-gold-300 text-sm sm:text-base flex items-center gap-2.5">
+                                <i class="fa-solid fa-caret-right text-gold-400 text-lg transition-transform duration-300" id="slide-detail-caret"></i>
+                                <span>Detaylı Açıklama, Kaynaklar ve Okul/Eğitim Sözü (Çentik)</span>
+                            </span>
+                            <span id="slide-detail-status" class="text-xs font-semibold px-3 py-1 rounded-full bg-navy-950 border border-gold-500/30 text-cream-200">Kapalı</span>
+                        </button>
+
+                        <div id="slide-detail-drawer" class="detail-drawer">
+                            <div class="detail-drawer-inner">
+                                <div class="p-5 sm:p-6 space-y-5 border-t border-gold-500/20">
+                                    <div>
+                                        <span class="text-xs uppercase tracking-widest text-gold-300 font-bold flex items-center gap-2 mb-2">
+                                            <i class="fa-solid fa-book-open text-gold-400"></i>
+                                            <span>Detaylı Tarihsel Açıklama</span>
+                                        </span>
+                                        <p id="slide-long-desc" class="text-cream-100/95 text-sm sm:text-base leading-relaxed"></p>
+                                    </div>
+
+                                    <div id="slide-sources" class="bg-navy-950/90 border border-gold-500/25 rounded-xl px-4 py-3 text-xs sm:text-sm flex flex-wrap items-center gap-2"></div>
+
+                                    <div class="bg-gradient-to-r from-gold-500/15 via-navy-800/80 to-navy-900 border border-gold-400/50 rounded-2xl p-4 sm:p-5">
+                                        <div class="flex items-start gap-3">
+                                            <i class="fa-solid fa-graduation-cap text-gold-400 text-2xl mt-0.5 shrink-0"></i>
+                                            <div>
+                                                <span class="text-xs uppercase tracking-widest text-gold-300 font-bold block mb-1">Atatürk'ün Okul ve Eğitim Sözü</span>
+                                                <p id="slide-edu-quote" class="font-serif italic text-base text-cream-50 leading-relaxed"></p>
+                                                <span id="slide-edu-quote-source" class="text-xs text-gold-400 font-semibold mt-1 block"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-navy-900 border-t-2 border-gold-500/30 px-4 sm:px-8 py-4 shrink-0">
+            <div class="max-w-7xl mx-auto">
+                <div class="w-full h-2.5 bg-navy-950 rounded-full overflow-hidden mb-4 border border-gold-500/20">
+                    <div id="slide-progress-bar" class="h-full bg-gradient-to-r from-gold-600 to-gold-400 transition-all duration-300" style="width: 11%"></div>
+                </div>
+
+                <div class="flex items-center justify-between gap-4">
+                    <button id="slide-prev-btn" class="smartboard-btn flex-1 sm:flex-initial sm:min-w-[200px] px-6 py-3.5 rounded-xl bg-navy-800 border-2 border-gold-500/40 text-cream-50 hover:bg-gold-500 hover:text-navy-950 font-bold text-base transition-all flex items-center justify-center gap-3">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        <span>Önceki Tarih</span>
+                    </button>
+
+                    <button id="slide-next-btn" class="smartboard-btn flex-1 sm:flex-initial sm:min-w-[200px] px-6 py-3.5 rounded-xl bg-gradient-to-r from-gold-600 to-gold-500 text-navy-950 hover:from-gold-500 hover:to-gold-400 font-bold text-base transition-all shadow-lg shadow-gold-500/20 flex items-center justify-center gap-3">
+                        <span>Sonraki Tarih</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SINAV PENCERESİ MODAL (5 SORU x 20 PUAN = 100 PUAN) -->
+    <div id="quiz-modal" class="fixed inset-0 z-50 hidden bg-navy-950/95 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+        <div class="relative max-w-4xl w-full bg-navy-900 border-2 border-gold-500/50 rounded-3xl p-6 sm:p-8 shadow-2xl my-auto">
+            <div class="flex items-center justify-between border-b border-gold-500/25 pb-4 mb-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-400">5 Soru • Her Soru 20 Puan • Toplam 100 Puan</span>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-cream-50">Atatürk Değerlendirme Sınavı</h3>
+                </div>
+                <button id="close-quiz-modal" aria-label="Sınavı Kapat" class="w-11 h-11 rounded-xl bg-navy-800 border border-gold-500/35 text-cream-100 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+            <div id="modal-quiz-host"></div>
+        </div>
+    </div>
+
+    <!-- ESKİ SINAVLARIM MODALI -->
+    <div id="past-exams-modal" class="fixed inset-0 z-50 hidden bg-navy-950/95 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+        <div class="relative max-w-4xl w-full bg-navy-900 border-2 border-gold-500/50 rounded-3xl p-6 sm:p-8 shadow-2xl my-auto max-h-[90vh] flex flex-col">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-gold-500/25 pb-4 mb-5 shrink-0">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-400">Tarayıcı Arşivi</span>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-cream-50">Eski Sınavlarım</h3>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button id="clear-past-exams-btn" class="px-3.5 py-2 rounded-xl bg-red-950/70 border border-red-500/40 text-red-200 hover:bg-red-800 text-xs font-bold transition-colors">
+                        <i class="fa-solid fa-trash-can mr-1"></i>Geçmişi Temizle
+                    </button>
+                    <button id="close-past-exams-modal" aria-label="Kapat" class="w-11 h-11 rounded-xl bg-navy-800 border border-gold-500/35 text-cream-100 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors">
+                        <i class="fa-solid fa-xmark text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            <div id="past-exams-list" class="overflow-y-auto space-y-4 pr-1 flex-1"></div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX MODAL (FOTOĞRAF BÜYÜTME) -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-navy-950/95 backdrop-blur-md flex items-center justify-center p-4 sm:p-6">
+        <div class="relative max-w-5xl w-full bg-navy-900 border-2 border-gold-500/50 rounded-2xl overflow-hidden shadow-2xl">
+            <button id="close-lightbox" aria-label="Kapat" class="smartboard-btn absolute top-4 right-4 z-10 px-4 py-2 rounded-xl bg-navy-950/90 border border-gold-500/50 text-cream-100 hover:bg-gold-500 hover:text-navy-950 flex items-center gap-2 font-bold">
+                <i class="fa-solid fa-xmark text-xl"></i>
+                <span class="hidden sm:inline">Kapat</span>
+            </button>
+
+            <div class="grid grid-cols-1 md:grid-cols-12">
+                <div class="md:col-span-7 bg-black flex items-center justify-center relative min-h-[320px] sm:min-h-[460px]">
+                    <img id="lightbox-img" src="" alt="" class="max-h-[75vh] w-auto object-contain">
+                    <button id="lb-prev" aria-label="Önceki Fotoğraf" class="smartboard-btn absolute left-3 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-navy-950/85 border border-gold-500/50 text-cream-100 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors">
+                        <i class="fa-solid fa-chevron-left text-lg"></i>
+                    </button>
+                    <button id="lb-next" aria-label="Sonraki Fotoğraf" class="smartboard-btn absolute right-3 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-navy-950/85 border border-gold-500/50 text-cream-100 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors">
+                        <i class="fa-solid fa-chevron-right text-lg"></i>
+                    </button>
+                </div>
+
+                <div class="md:col-span-5 p-6 sm:p-8 flex flex-col justify-between bg-navy-900">
+                    <div>
+                        <span id="lightbox-date" class="inline-block px-4 py-1.5 rounded-full bg-gold-500/20 border border-gold-500/40 text-gold-300 text-sm font-bold tracking-wider mb-4"></span>
+                        <h3 id="lightbox-title" class="font-serif text-2xl sm:text-3xl font-bold text-cream-50 mb-4"></h3>
+                        <p id="lightbox-desc" class="text-cream-100/90 text-base leading-relaxed"></p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-gold-500/20 flex items-center justify-between text-sm text-cream-200/70">
+                        <span id="lightbox-location"></span>
+                        <span id="lightbox-index" class="font-mono font-bold text-gold-400"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /* ==========================================================================
+           GÖRSEL YÜKLEYİCİ & YEDEKLEME
+           ========================================================================== */
+        function getWikiImageUrl(filename, width = 900) {
+            const safeName = filename.includes('%') ? filename : encodeURIComponent(filename);
+            return `https://commons.wikimedia.org/wiki/Special:FilePath/${safeName}?width=${width}`;
+        }
+
+        function handleImageFallback(imgElement, captionText, secondaryFilename = null) {
+            if (secondaryFilename && !imgElement.dataset.fallbackTried) {
+                imgElement.dataset.fallbackTried = "true";
+                imgElement.src = getWikiImageUrl(secondaryFilename, 900);
+                return;
+            }
+            imgElement.onerror = null;
+            const svgMarkup = `
+                <svg xmlns="http://www.w3.org/2000/svg" width="800" height="550" viewBox="0 0 800 550">
+                    <defs>
+                        <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#131c31"/>
+                            <stop offset="100%" stop-color="#070b14"/>
+                        </linearGradient>
+                    </defs>
+                    <rect width="800" height="550" fill="url(#bg)"/>
+                    <rect x="24" y="24" width="752" height="502" rx="16" fill="none" stroke="#d4af37" stroke-opacity="0.45" stroke-width="2.5"/>
+                    <circle cx="400" cy="210" r="62" fill="none" stroke="#d4af37" stroke-opacity="0.6" stroke-width="2.5"/>
+                    <text x="400" y="222" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#e2be6b" text-anchor="middle">1881 - 1938</text>
+                    <text x="400" y="325" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#f5efe2" text-anchor="middle">${captionText}</text>
+                    <text x="400" y="365" font-family="sans-serif" font-size="14" fill="#d4af37" letter-spacing="3" text-anchor="middle">TARİHİ ARŞİV KAYDI</text>
+                </svg>
+            `;
+            imgElement.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgMarkup.trim());
+        }
+
+        /* ==========================================================================
+           KRONOLOJİK DÖNEMLER (9 DÖNEM - KISA ÖZET AÇIK, DETAY/KAYNAK/SÖZ ÇENTİKLE KAPALI)
+           ========================================================================== */
+        const timelineData = [
+            {
+                year: "1881",
+                category: "erken",
+                title: "Selanik'te Doğduğu Ev ve Çocukluk Yılları",
+                subtitle: "Koca Kasım Paşa Mahallesi — Selanik",
+                shortDescription: "Mustafa Kemal, 1881 yılında Selanik'te dünyaya geldi. İlköğrenimine önce mahalle mektebinde, ardından çağdaş yöntemlerle eğitim veren Şemsi Efendi Mektebi'nde başladı.",
+                longDescription: "Osmanlı İmparatorluğu'nun Batı'ya açılan canlı liman kenti Selanik'te 1881'de doğan Mustafa, babası Ali Rıza Efendi'nin çağdaş eğitim yaklaşımıyla önce kısa süreli mahalle mektebine, ardından modern eğitim veren Şemsi Efendi Mektebi'ne gitti. Babasının vefatının ardından bir süre dayısının çiftliğinde kaldıktan sonra Selanik'e dönerek öğrenimine devam etti.",
+                sources: [
+                    { name: "ATAM - Atatürk'ün Hayatı", url: "https://www.atam.gov.tr/ataturkun-hayati" },
+                    { name: "TDV İslam Ansiklopedisi", url: "https://islamansiklopedisi.org.tr/ataturk-mustafa-kemal" }
+                ],
+                eduQuote: "Okul genç beyinlere insanlığa saygıyı, millet ve ülkeye sevgiyi, bağımsızlık onurunu öğretir.",
+                eduQuoteSource: "Gazi Mustafa Kemal Atatürk",
+                image: getWikiImageUrl("Ataturk-birth-house.jpg", 900),
+                fallbackFile: "Ataturk1930s.jpg",
+                imageCaption: "Selanik'te Doğduğu Pembe Ev (Atatürk Evi)"
+            },
+            {
+                year: "1893 - 1905",
+                category: "erken",
+                title: "Askeri Okullar ve Harp Akademisi",
+                subtitle: "Selanik, Manastır ve İstanbul",
+                shortDescription: "1893'te Selanik Askeri Rüştiyesi'ne girdi ve matematik öğretmeni tarafından 'Kemal' adını aldı. Manastır Askeri İdadisi ve Harp Okulu'nun ardından 1905'te Harp Akademisi'nden Kurmay Yüzbaşı olarak mezun oldu.",
+                longDescription: "Askerlik mesleğine duyduğu istekle askeri okullara yönelen Mustafa Kemal, Selanik Askeri Rüştiyesi'nde matematik öğretmeni Yüzbaşı Mustafa Sabri Bey'den 'Kemal' adını aldı. Manastır Askeri İdadisi'nde tarih ve edebiyatla vatan bilincini derinleştirdi; İstanbul'daki Harp Okulu ve Harp Akademisi'nde ise ülke sorunlarını tartışan aydın bir subay olarak yetişti.",
+                sources: [
+                    { name: "Türk Tarih Kurumu (TTK)", url: "https://www.ttk.gov.tr/mustafa-kemal-ataturk/" },
+                    { name: "MSB - Atatürk Köşesi", url: "https://www.msb.gov.tr/Ataturk" }
+                ],
+                eduQuote: "Eğitimdir ki bir milleti ya hür, bağımsız, şanlı, yüksek bir topluluk halinde yaşatır; ya da esaret ve sefalete terk eder.",
+                eduQuoteSource: "Gazi Mustafa Kemal Atatürk (1925)",
+                image: getWikiImageUrl("Mustafa_Kemal_in_1905.jpg", 900),
+                fallbackFile: "Ataturk1930s.jpg",
+                imageCaption: "Kurmay Yüzbaşı Mustafa Kemal (1905)"
+            },
+            {
+                year: "1915",
+                category: "cephe",
+                title: "Çanakkale Cephesi ve Anafartalar",
+                subtitle: "Arıburnu, Conkbayırı ve Anafartalar — Gelibolu",
+                shortDescription: "19. Tümen Komutanı Yarbay Mustafa Kemal, Çanakkale'de düşman ilerleyişini durdurdu ve Anafartalar Grup Komutanı olarak kazandığı zaferlerle İstanbul'u ve boğazları savundu.",
+                longDescription: "25 Nisan 1915'te İtilaf kuvvetlerinin Arıburnu çıkarmasında inisiyatif alarak 57. Alay'ı Conkbayırı'na yönlendiren Yarbay Mustafa Kemal, düşmanın hakim tepeleri tutmasını engelledi. Ağustos 1915'te Anafartalar Grup Komutanlığı'nda I. ve II. Anafartalar zaferlerini kazanarak milli liderliğinin ilk büyük adımını attı.",
+                sources: [
+                    { name: "Kültür ve Turizm Bakanlığı - Çanakkale", url: "https://www.ktb.gov.tr/TR-96300/canakkale-savaslari.html" },
+                    { name: "ATAM - Çanakkale Cephesi", url: "https://www.atam.gov.tr" }
+                ],
+                eduQuote: "Bir millet irfan ordusuna malik olmadıkça, muharebe meydanlarında ne kadar parlak zaferler elde ederse etsin, o zaferlerin kalıcı sonuçlar vermesi ancak irfan ordusuna bağlıdır.",
+                eduQuoteSource: "Gazi Mustafa Kemal Atatürk (1923)",
+                image: getWikiImageUrl("Mustafa_Kemal_during_the_Gallipoli_Campaign.jpg", 900),
+                fallbackFile: "Mustafa_Kemal_in_Gallipoli.jpg",
+                imageCaption: "Çanakkale Cephesi'nde Mustafa Kemal (1915)"
+            },
+            {
+                year: "19 Mayıs 1919",
+                category: "cephe",
+                title: "Bandırma Vapuru ile Samsun'a Çıkış",
+                subtitle: "Milli Mücadele'nin Başlangıcı — Samsun",
+                shortDescription: "Anadolu'nun işgallerine karşı 9. Ordu Müfettişi olarak Bandırma Vapuru ile 19 Mayıs 1919'da Samsun'a çıktı ve Kurtuluş Savaşı'nı başlattı.",
+                longDescription: "16 Mayıs 1919'da İstanbul'dan hareket eden Bandırma Vapuru ile 19 Mayıs 1919 sabahı Samsun'a çıkan Mustafa Kemal Paşa, Havza ve Amasya adımlarıyla ulusal direnişi örgütlemeye başladı. Milletin bağımsızlığını yine milletin azim ve kararının kurtaracağı ilkesini ortaya koydu.",
+                sources: [
+                    { name: "TBMM Resmi Sitesi", url: "https://www.tbmm.gov.tr" },
+                    { name: "ATAM - Samsun'a Çıkış", url: "https://www.atam.gov.tr/ataturkun-hayati" }
+                ],
+                eduQuote: "Gençler! Cesaretimizi takviye ve idame eden sizlersiniz. Siz, almakta olduğunuz terbiye ve irfan ile insanlık ve medeniyetin en kıymetli timsali olacaksınız.",
+                eduQuoteSource: "Gazi Mustafa Kemal Atatürk",
+                image: getWikiImageUrl("Band%C4%B1rma_Vapuru.png", 900),
+                fallbackFile: "Landing_at_Samsun.jpg",
+                imageCaption: "Bandırma Vapuru (1919)"
+            },
+            {
+                year: "1919 - 1920",
+                category: "cephe",
+                title: "Kongreler ve TBMM'nin Açılışı (23 Nisan 1920)",
+                subtitle: "Erzurum, Sivas ve Ankara'da Gazi Meclis",
+                shortDescription: "Erzurum ve Sivas Kongreleri ile milli birlik pekiştirildi; 23 Nisan 1920'de Ankara'da Türkiye Büyük Millet Meclisi açılarak ulusal egemenlik temeli atıldı.",
+                longDescription: "Erzurum ve Sivas Kongreleri'nde manda ve himaye reddedilip müdafaa-i hukuk cemiyetleri birleştirildi. İstanbul'un resmen işgalinin ardından 23 Nisan 1920'de Ankara'da açılan TBMM, egemenliğin millete ait olduğunu ilan etti ve Kurtuluş Savaşı'nı yönetti.",
+                sources: [
+                    { name: "TBMM - Tarihçe", url: "https://www.tbmm.gov.tr/kurumsal/tarihce" },
+                    { name: "Türk Tarih Kurumu (TTK)", url: "https://www.ttk.gov.tr" }
+                ],
+                eduQuote: "Küçük hanımlar, küçük beyler! Sizler hepiniz geleceğin bir gülü, yıldızı ve ikbal ışığısınız. Memleketi asıl ışığa boğacak olan sizsiniz.",
+                eduQuoteSource: "Gazi Mustafa Kemal Atatürk",
+                image: getWikiImageUrl("TBMM_a%C3%A7%C4%B1l%C4%B1%C5%9F%C4%B1_23_Nisan_1920.jpg", 900),
+                fallbackFile: "Mustafa_Kemal_Ataturk_1919_Sivas_Congress.jpg",
+                imageCaption: "TBMM'nin Açılışı (23 Nisan 1920)"
+            },
+            {
+                year: "30 Ağustos 1922",
+                category: "cephe",
+                title: "Başkomutanlık Meydan Muharebesi ve Büyük Zafer",
+                subtitle: "Kocatepe'den Dumlupınar ve İzmir'e",
+                shortDescription: "26 Ağustos 1922'de Kocatepe'den başlayan Büyük Taarruz, 30 Ağustos Başkomutanlık Meydan Muharebesi ile kesin zafere ulaştı ve Anadolu işgalden kurtarıldı.",
+                longDescription: "Başkomutan Gazi Mustafa Kemal Paşa'nın sevk ve idaresindeki Türk ordusu, 26 Ağustos'ta Kocatepe'den taarruza geçti ve 30 Ağustos'ta Dumlupınar'da düşmanı ağır yenilgiye uğrattı. 9 Eylül'de İzmir'e girilmesiyle askeri mücadele başarıyla tamamlandı.",
+                sources: [
+                    { name: "Milli Savunma Bakanlığı", url: "https://www.msb.gov.tr" },
+                    { name: "Türk Tarih Kurumu (TTK)", url: "https://www.ttk.gov.tr" }
+                ],
+                eduQuote: "Öğretmenler! Yeni nesil sizin eseriniz olacaktır. Eserin kıymeti, sizin maharetiniz ve fedakârlığınız derecesiyle mütenasip bulunacaktır.",
+                eduQuoteSource: "Gazi Mustafa Kemal Atatürk (1924)",
+                image: getWikiImageUrl("Atat%C3%BCrk_in_Kocatepe_before_the_start_of_the_Great_Offensive,_August_30,_1922.jpg", 900),
+                fallbackFile: "Ataturk1930s.jpg",
+                imageCaption: "Başkomutan Mustafa Kemal Kocatepe'de (1922)"
+            },
+            {
+                year: "29 Ekim 1923",
+                category: "cumhuriyet",
+                title: "Cumhuriyetin İlanı",
+                subtitle: "Türkiye Cumhuriyeti'nin Kuruluşu — Ankara",
+                shortDescription: "29 Ekim 1923'te Cumhuriyet ilan edildi ve Gazi Mustafa Kemal Atatürk oybirliğiyle Türkiye Cumhuriyeti'nin ilk Cumhurbaşkanı seçildi.",
+                longDescription: "Lozan Barış Antlaşması'nın ardından devlet yönetimindeki belirsizliği gidermek için 29 Ekim 1923'te anayasa değişikliği ile Cumhuriyet ilan edildi. TBMM'de yapılan oylamada Mustafa Kemal Atatürk ilk Cumhurbaşkanı seçilerek modern devlet yapılanmasının önü açıldı.",
+                sources: [
+                    { name: "TBMM - Cumhuriyetin İlanı", url: "https://www.tbmm.gov.tr" },
+                    { name: "ATAM - Cumhuriyetin İlanı", url: "https://www.atam.gov.tr" }
+                ],
+                eduQuote: "Ey yükselen yeni nesil! İstikbal sizsiniz. Cumhuriyeti biz kurduk, onu yükseltecek ve yaşatacak sizsiniz.",
+                eduQuoteSource: "Gazi Mustafa Kemal Atatürk (1924)",
+                image: getWikiImageUrl("1923_11_03_Resimli_Gazete_Cumhuriyetin_Ilani.jpg", 900),
+                fallbackFile: "Ataturk1930s.jpg",
+                imageCaption: "Cumhuriyetin İlanını Duyuran Gazete (1923)"
+            },
+            {
+                year: "1924 - 1934",
+                category: "cumhuriyet",
+                title: "İnkılaplar, Harf Devrimi ve Kadın Hakları",
+                subtitle: "Eğitim Birliği, Yeni Türk Harfleri ve Yurttaşlık Hakları",
+                shortDescription: "Tevhid-i Tedrisat, Medeni Kanun, 1928 Harf Devrimi ve Başöğretmenlik ile 1934'te kadınlara seçme-seçilme hakkı gibi köklü çağdaşlaşma adımları atıldı.",
+                longDescription: "3 Mart 1924'te eğitimde birlik sağlandı; 1 Kasım 1928'de Yeni Türk Harfleri kabul edilerek yurt gezilerinde kara tahta başında okuma-yazma seferberliği başlatıldı. TTK ve TDK kuruldu; 1934'te kadınlara milletvekili seçme ve seçilme hakkı tanındı.",
+                sources: [
+                    { name: "Türk Dil Kurumu (TDK)", url: "https://tdk.gov.tr" },
+                    { name: "ATAM - İnkılap Tarihi", url: "https://www.atam.gov.tr" }
+                ],
+                eduQuote: "Hayatta en hakiki mürşit ilimdir, fendir. İlim ve fennin haricinde mürşit aramak gaflettir, cehalettir, dalalettir.",
+                eduQuoteSource: "Gazi Mustafa Kemal Atatürk (1924)",
+                image: getWikiImageUrl("Mustafa_Kemal_harf_devriminde.jpg", 900),
+                fallbackFile: "Ataturk1930s.jpg",
+                imageCaption: "Başöğretmen Mustafa Kemal Harf Devriminde (1928)"
+            },
+            {
+                year: "10 Kasım 1938",
+                category: "cumhuriyet",
+                title: "Dolmabahçe'den Anıtkabir'e Sonsuzluğa",
+                subtitle: "10 Kasım 1938 ve Ankara'daki Ebedi İstirahatgah",
+                shortDescription: "Gazi Mustafa Kemal Atatürk, 10 Kasım 1938 saat 09.05'te Dolmabahçe Sarayı'nda ebediyete intikal etti; 10 Kasım 1953'te Ankara'daki Anıtkabir'e defnedildi.",
+                longDescription: "Ömrünü milletinin bağımsızlığına ve çağdaşlaşmasına adayan Atatürk, 10 Kasım 1938'de İstanbul'da vefat etti. Önce Etnografya Müzesi'nde, 10 Kasım 1953'ten itibaren ise Ankara'daki Anıtkabir'de sonsuz saygı ve minnetle anılmaktadır.",
+                sources: [
+                    { name: "Anıtkabir Resmi Sitesi", url: "https://www.anitkabir.tsk.tr" },
+                    { name: "TDV İslam Ansiklopedisi", url: "https://islamansiklopedisi.org.tr/ataturk-mustafa-kemal" }
+                ],
+                eduQuote: "Öğretmenler! Cumhuriyet; fikren, ilmen, fennen, bedenen kuvvetli ve yüksek seciyeli muhafızlar ister. Yeni nesli yetiştirmek sizin elinizdedir.",
+                eduQuoteSource: "Gazi Mustafa Kemal Atatürk",
+                image: getWikiImageUrl("An%C4%B1tkabir_g%C3%BCn_bat%C4%B1m%C4%B1_g%C3%B6r%C3%BCnt%C3%BCs%C3%BC.jpg", 900),
+                fallbackFile: "Ataturk1930s.jpg",
+                imageCaption: "Anıtkabir — Ankara"
+            }
+        ];
+
+        /* ==========================================================================
+           FOTOĞRAF GALERİSİ, İLKELER VE SÖZLER VERİLERİ
+           ========================================================================== */
+        const galleryData = [
+            { id: 1, category: "egitim", date: "1881", title: "Selanik'te Doğduğu Pembe Ev", location: "Selanik", description: "Mustafa Kemal Atatürk'ün 1881'de doğduğu Selanik Atatürk Evi.", image: getWikiImageUrl("Ataturk-birth-house.jpg", 900), fallbackFile: "Ataturk1930s.jpg" },
+            { id: 2, category: "cephe", date: "1915", title: "Çanakkale Cephesi", location: "Gelibolu", description: "19. Tümen Komutanı Yarbay Mustafa Kemal Çanakkale siperlerinde.", image: getWikiImageUrl("Mustafa_Kemal_during_the_Gallipoli_Campaign.jpg", 900), fallbackFile: "Ataturk1930s.jpg" },
+            { id: 3, category: "cephe", date: "19 Mayıs 1919", title: "Bandırma Vapuru", location: "Samsun", description: "Milli Mücadele'yi başlatan tarihi Bandırma Vapuru.", image: getWikiImageUrl("Band%C4%B1rma_Vapuru.png", 900), fallbackFile: "Ataturk1930s.jpg" },
+            { id: 4, category: "devlet", date: "4 Eylül 1919", title: "Sivas Kongresi Günleri", location: "Sivas", description: "Sivas Kongresi sırasında Mustafa Kemal Paşa.", image: getWikiImageUrl("Mustafa_Kemal_Ataturk_1919_Sivas_Congress.jpg", 900), fallbackFile: "Ataturk1930s.jpg" },
+            { id: 5, category: "devlet", date: "23 Nisan 1920", title: "TBMM'nin Açılışı", location: "Ankara", description: "Türkiye Büyük Millet Meclisi'nin açılışı.", image: getWikiImageUrl("TBMM_a%C3%A7%C4%B1l%C4%B1%C5%9F%C4%B1_23_Nisan_1920.jpg", 900), fallbackFile: "Ataturk1930s.jpg" },
+            { id: 6, category: "cephe", date: "30 Ağustos 1922", title: "Başkomutan Kocatepe'de", location: "Afyonkarahisar", description: "Büyük Taarruz öncesinde Kocatepe'de Mustafa Kemal.", image: getWikiImageUrl("Atat%C3%BCrk_in_Kocatepe_before_the_start_of_the_Great_Offensive,_August_30,_1922.jpg", 900), fallbackFile: "Ataturk1930s.jpg" },
+            { id: 7, category: "devlet", date: "29 Ekim 1923", title: "Cumhuriyetin İlanı", location: "Ankara", description: "Cumhuriyetin ilanını duyuran tarihi gazete sayfası.", image: getWikiImageUrl("1923_11_03_Resimli_Gazete_Cumhuriyetin_Ilani.jpg", 900), fallbackFile: "Ataturk1930s.jpg" },
+            { id: 8, category: "egitim", date: "1928", title: "Başöğretmen Harf Devriminde", location: "Yurt Gezileri", description: "Yeni Türk harflerini kara tahta başında öğretirken.", image: getWikiImageUrl("Mustafa_Kemal_harf_devriminde.jpg", 900), fallbackFile: "Ataturk1930s.jpg" },
+            { id: 9, category: "devlet", date: "10 Kasım 1938 - ∞", title: "Anıtkabir", location: "Ankara", description: "Ebedi istirahatgahı Anıtkabir.", image: getWikiImageUrl("An%C4%B1tkabir_g%C3%BCn_bat%C4%B1m%C4%B1_g%C3%B6r%C3%BCnt%C3%BCs%C3%BC.jpg", 900), fallbackFile: "Ataturk1930s.jpg" }
+        ];
+
+        const principlesData = [
+            { title: "Cumhuriyetçilik", icon: "fa-landmark", summary: "Egemenliğin kayıtsız şartsız millete ait olmasıdır.", detail: "Halk iradesini, seçme ve seçilme hakkını, demokrasiyi ve hukukun üstünlüğünü esas alır." },
+            { title: "Milliyetçilik", icon: "fa-flag", summary: "Ortak tarih, kültür ve ülkü birliğine dayanan çağdaş ulus anlayışıdır.", detail: "Vatanını seven herkesi kucaklayan, ayrımcılığı reddeden birleştirici ve barışçı bir ilkedir." },
+            { title: "Halkçılık", icon: "fa-people-group", summary: "Kanun önünde herkesin mutlak eşitliğidir.", detail: "Hiçbir zümre veya sınıfa ayrıcalık tanımayan, devlet imkanlarını halkın refahı için kullanan ilkedir." },
+            { title: "Devletçilik", icon: "fa-industry", summary: "Ekonomik kalkınmada devlet ve özel sektör iş birliğidir.", detail: "Sanayileşme, ulaşım ve kalkınma hamlelerinin planlı ve güçlü şekilde yürütülmesini sağlar." },
+            { title: "Laiklik", icon: "fa-scale-balanced", summary: "Din ve devlet işlerinin ayrılması, akıl ve bilimin rehberliğidir.", detail: "Din ve vicdan özgürlüğünü güvence altına alır, devlet yönetimini akılcı temellere dayandırır." },
+            { title: "İnkılapçılık", icon: "fa-arrows-rotate", summary: "Çağın gereklerine göre sürekli yenilenme ve ilerlemedir.", detail: "Çağdaş bilim ve teknolojiye açık olarak sürekli daha ileriye gitmeyi hedefler." }
+        ];
+
+        const quotesData = [
+            { category: "bilim", text: "Hayatta en hakiki mürşit ilimdir, fendir.", context: "Samsun, 22 Eylül 1924" },
+            { category: "cumhuriyet", text: "Egemenlik kayıtsız şartsız milletindir.", context: "TBMM, 1920" },
+            { category: "genclik", text: "Ey yükselen yeni nesil! İstikbal sizsiniz. Cumhuriyeti biz kurduk, onu yükseltecek ve yaşatacak sizsiniz.", context: "Dumlupınar, 30 Ağustos 1924" },
+            { category: "baris", text: "Yurtta sulh, cihanda sulh.", context: "20 Nisan 1931" },
+            { category: "bilim", text: "Öğretmenler! Yeni nesil sizin eseriniz olacaktır.", context: "25 Ağustos 1924" },
+            { category: "cumhuriyet", text: "Benim naçiz vücudum elbet bir gün toprak olacaktır, ancak Türkiye Cumhuriyeti ilelebet payidar kalacaktır.", context: "1926" },
+            { category: "genclik", text: "Bütün ümidim gençliktedir.", context: "Gençliğe İnanç" },
+            { category: "baris", text: "Tarih yazmak, tarih yapmak kadar mühimdir.", context: "Türk Tarih Kurumu, 1931" }
+        ];
+
+        /* ==========================================================================
+           120 SORULUK GENİŞ SINAV HAVUZU (HER SORU 20 PUAN, TOPLAM 5 SORU = 100 PUAN)
+           ========================================================================== */
+        const questionBank = [
+            // 1 - 20: Çocukluk, Eğitim ve Askeri Okullar
+            { q: "Mustafa Kemal Atatürk hangi şehirde dünyaya gelmiştir?", opts: ["Selanik", "Manastır", "İstanbul", "Edirne"], ans: 0 },
+            { q: "Mustafa Kemal'in ilköğrenimine başladığı modern okul hangisidir?", opts: ["Şemsi Efendi Mektebi", "Kuleli Askeri Lisesi", "Darüşşafaka", "Galatasaray Lisesi"], ans: 0 },
+            { q: "'Kemal' adını Mustafa'ya askeri rüştiyede hangi dersin öğretmeni vermiştir?", opts: ["Matematik", "Tarih", "Coğrafya", "Edebiyat"], ans: 0 },
+            { q: "Mustafa Kemal askeri idadi eğitimini hangi şehirde tamamlamıştır?", opts: ["Manastır", "Bursa", "İzmir", "Konya"], ans: 0 },
+            { q: "1905 yılında hangi rütbeyle Harp Akademisi'nden mezun olmuştur?", opts: ["Kurmay Yüzbaşı", "Binbaşı", "Miralay", "Müşir"], ans: 0 },
+            { q: "Mustafa Kemal'in babasının adı nedir?", opts: ["Ali Rıza Efendi", "Mehmet Emin Bey", "Hasan Tahsin Bey", "Hüseyin Avni Bey"], ans: 0 },
+            { q: "Mustafa Kemal'in annesinin adı nedir?", opts: ["Zübeyde Hanım", "Halide Hanım", "Afet Hanım", "Fikriye Hanım"], ans: 0 },
+            { q: "Mustafa Kemal'in kız kardeşinin adı nedir?", opts: ["Makbule (Atadan)", "Latife", "Sabiha", "Ülkü"], ans: 0 },
+            { q: "Mustafa Kemal çocukluğunda kısa süre hangi okulda da okumuş, annesinin isteğiyle buradan ayrılmıştır?", opts: ["Mahalle Mektebi", "Bahriye Mektebi", "Mülkiye Mektebi", "Tıbbiye"], ans: 0 },
+            { q: "Manastır Askeri İdadisi'nde Mustafa Kemal'in hitabet ve yazın ilgisini etkileyen yakın arkadaşı kimdir?", opts: ["Ömer Naci", "Fethi Bey", "Rauf Bey", "Kazım Bey"], ans: 0 },
+            { q: "Manastır yıllarında Mustafa Kemal'e tarih sevgisi ve bilinci kazandıran öğretmen kimdir?", opts: ["Mehmet Tevfik Bey", "Nakiye Hanım", "İsmail Hakkı Bey", "Celal Bey"], ans: 0 },
+            { q: "Mustafa Kemal Harp Okulu'na hangi yılda girmiştir?", opts: ["1899", "1893", "1905", "1911"], ans: 0 },
+            { q: "Harp Akademisi'nden mezun olduktan sonra ilk staj görevini nerede yapmıştır?", opts: ["Şam (5. Ordu)", "Trablusgarp", "Sofya", "Kars"], ans: 0 },
+            { q: "Mustafa Kemal 1911 yılında hangi bölgeye gönüllü subay olarak gitmiştir?", opts: ["Trablusgarp", "Kırım", "Mısır", "Tunus"], ans: 0 },
+            { q: "Trablusgarp Savaşı'nda Mustafa Kemal hangi bölgede başarılı savunmalar yapmıştır?", opts: ["Derne ve Tobruk", "Gallipoli ve Seddülbahir", "Plevne ve Şıpka", "Kafkas ve Kanal"], ans: 0 },
+            { q: "Balkan Savaşları sırasında Mustafa Kemal hangi cephede görev yapmıştır?", opts: ["Gelibolu ve Dimetoka", "Galiçya", "Hicaz", "Filistin"], ans: 0 },
+            { q: "I. Dünya Savaşı öncesinde Mustafa Kemal hangi başkentte askeri ataşelik yapmıştır?", opts: ["Sofya", "Viyana", "Roma", "Madrid"], ans: 0 },
+            { q: "Sofya askeri ataşeliği sırasında Mustafa Kemal hangi rütbeye yükselmiştir?", opts: ["Yarbay", "Teğmen", "Üsteğmen", "General"], ans: 0 },
+            { q: "Mustafa Kemal'in Selanik'te doğduğu evin mimari rengiyle nasıl anılır?", opts: ["Pembe Ev", "Beyaz Köşk", "Mavi Konak", "Sarı Saray"], ans: 0 },
+            { q: "Atatürk'ün eğitim anlayışında hangi iki temel unsur birlikte vurgulanır?", opts: ["Akıl ve bilim", "Ezber ve baskı", "İçe kapanma ve taklit", "Rastlantı ve şans"], ans: 0 },
+
+            // 21 - 45: Çanakkale ve Milli Mücadele
+            { q: "Çanakkale Cephesi'nde 'Ben size taarruzu emretmiyorum, ölmeyi emrediyorum!' sözü hangi cephede söylenmiştir?", opts: ["Conkbayırı / Arıburnu", "Kocatepe", "Dumlupınar", "Sakarya"], ans: 0 },
+            { q: "Çanakkale Savaşları sırasında Mustafa Kemal hangi tümenin komutanıydı?", opts: ["19. Tümen", "5. Ordu", "9. Ordu", "1. Kolordu"], ans: 0 },
+            { q: "Çanakkale'de Anafartalar Grup Komutanlığı sırasında kazanılan önemli zaferler hangileridir?", opts: ["I. ve II. Anafartalar Zaferleri", "Plevne Savunması", "Büyük Taarruz", "Malazgirt Zaferi"], ans: 0 },
+            { q: "Çanakkale Cephesi'ndeki başarılarından sonra Mustafa Kemal hangi rütbeye terfi etmiştir?", opts: ["Albay", "Teğmen", "Yüzbaşı", "Asteğmen"], ans: 0 },
+            { q: "19 Mayıs 1919'da Samsun'a hangi gemi ile ulaşmıştır?", opts: ["Bandırma Vapuru", "Hamidiye Kruvazörü", "Yavuz Zırhlısı", "Ertuğrul Yatı"], ans: 0 },
+            { q: "19 Mayıs hangi bayram olarak kutlanmaktadır?", opts: ["Atatürk'ü Anma, Gençlik ve Spor Bayramı", "Zafer Bayramı", "Cumhuriyet Bayramı", "Ulusal Egemenlik Bayramı"], ans: 0 },
+            { q: "Aşağıdakilerden hangisi Kurtuluş Savaşı'nın hazırlık kongrelerinden biridir?", opts: ["Sivas Kongresi", "Lozan Konferansı", "Mondros Görüşmeleri", "Paris Konferansı"], ans: 0 },
+            { q: "Erzurum ve Sivas Kongrelerinde ortak olarak hangi ilke öne çıkmıştır?", opts: ["Manda ve himayenin reddi", "Saltanatın sürdürülmesi", "Dış borç alınması", "Sınırların daraltılması"], ans: 0 },
+            { q: "Milli Mücadele'nin amaç, gerekçe ve yönteminin belirtildiği ilk belge hangisidir?", opts: ["Amasya Genelgesi", "Dolmabahçe Beyannamesi", "Ankara Anlaşması", "Batum Antlaşması"], ans: 0 },
+            { q: "Erzurum Kongresi'nin temel özelliklerinden biri nedir?", opts: ["Toplanış açısından bölgesel, kararları açısından ulusal olması", "Tamamen dış devletlerce düzenlenmesi", "Sadece ekonomik kararlar alması", "İstanbul'da toplanması"], ans: 0 },
+            { q: "Sivas Kongresi'nde tüm ulusal cemiyetler hangi çatı altında birleştirilmiştir?", opts: ["Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti", "İttihat ve Terakki Cemiyeti", "Hürriyet ve İtilaf Fırkası", "Teali-i İslam Cemiyeti"], ans: 0 },
+            { q: "Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?", opts: ["23 Nisan 1920", "19 Mayıs 1919", "30 Ağustos 1922", "29 Ekim 1923"], ans: 0 },
+            { q: "TBMM'nin açılış günü hangi bayram olarak ilan edilmiştir?", opts: ["Ulusal Egemenlik ve Çocuk Bayramı", "Öğretmenler Günü", "Zafer Bayramı", "Cumhuriyet Bayramı"], ans: 0 },
+            { q: "Kurtuluş Savaşı'nda Batı Cephesi'nde kazanılan ilk askeri zafer hangisidir?", opts: ["I. İnönü Zaferi", "Büyük Taarruz", "Sakarya Meydan Muharebesi", "Başkomutanlık Meydan Muharebesi"], ans: 0 },
+            { q: "İstiklal Marşı hangi savaşın ardından TBMM tarafından milli marş olarak kabul edilmiştir?", opts: ["I. İnönü Zaferi", "Çanakkale Savaşı", "Trablusgarp Savaşı", "Balkan Savaşları"], ans: 0 },
+            { q: "İstiklal Marşı'nın yazarı kimdir?", opts: ["Mehmet Akif Ersoy", "Ziya Gökalp", "Yahya Kemal Beyatlı", "Namık Kemal"], ans: 0 },
+            { q: "Sakarya Meydan Muharebesi'nden sonra TBMM tarafından Mustafa Kemal'e hangi rütbe ve unvan verilmiştir?", opts: ["Mareşal ve Gazi", "Korgeneral", "Amiral", "Tuğgeneral"], ans: 0 },
+            { q: "Sakarya Meydan Muharebesi'nde Mustafa Kemal'in ünlü taktik sözü hangisidir?", opts: ["Hattı müdafaa yoktur, sathı müdafaa vardır. O satıh bütün vatandır.", "Ordular, ilk hedefiniz Akdeniz'dir.", "Yurtta sulh, cihanda sulh.", "Ne mutlu Türküm diyene."], ans: 0 },
+            { q: "Büyük Taarruz 26 Ağustos 1922 sabahı hangi tepeden başlatılmıştır?", opts: ["Kocatepe", "Nene Hatun Tepesi", "Çamlıca Tepesi", "Karatepe"], ans: 0 },
+            { q: "30 Ağustos hangi bayramdır?", opts: ["Zafer Bayramı", "Cumhuriyet Bayramı", "Gençlik Bayramı", "Demokrasi Günü"], ans: 0 },
+            { q: "Başkomutanlık Meydan Muharebesi'nden sonra 'Ordular, ilk hedefiniz Akdeniz'dir. İleri!' emri hangi cepheye yöneliktir?", opts: ["Ege / İzmir", "Kafkasya", "Trakya", "Suriye"], ans: 0 },
+            { q: "İzmir'in düşman işgalinden kurtuluş tarihi nedir?", opts: ["9 Eylül 1922", "30 Ağustos 1922", "19 Mayıs 1919", "29 Ekim 1923"], ans: 0 },
+            { q: "Kurtuluş Savaşı'nın silahlı çatışmalarını sona erdiren ateşkes antlaşması hangisidir?", opts: ["Mudanya Mütarekesi", "Mondros Mütarekesi", "Versay Antlaşması", "Sevr Antlaşması"], ans: 0 },
+            { q: "Türk ulusunun bağımsızlığını tüm dünyaya resmen kabul ettiren barış antlaşması hangisidir?", opts: ["Lozan Barış Antlaşması", "Berlin Antlaşması", "Brest-Litovsk Antlaşması", "Bükreş Antlaşması"], ans: 0 },
+            { q: "Samsun'a çıkışın ardından yayınlanan ve ulusal bağımsızlık çağrısı yapan ilk genelge hangisidir?", opts: ["Havza Genelgesi", "Amasya Genelgesi", "Erzurum Beyannamesi", "Sivas Bildirisi"], ans: 0 },
+
+            // 46 - 75: Cumhuriyet, İnkılaplar ve Devlet Düzeni
+            { q: "Cumhuriyet hangi tarihte ilan edilmiştir?", opts: ["29 Ekim 1923", "23 Nisan 1920", "1 Kasım 1922", "3 Mart 1924"], ans: 0 },
+            { q: "Türkiye Cumhuriyeti'nin ilk Cumhurbaşkanı kimdir?", opts: ["Mustafa Kemal Atatürk", "İsmet İnönü", "Celal Bayar", "Kazım Karabekir"], ans: 0 },
+            { q: "Saltanat ne zaman kaldırılmıştır?", opts: ["1 Kasım 1922", "29 Ekim 1923", "1 Kasım 1928", "5 Aralık 1934"], ans: 0 },
+            { q: "Cumhuriyetin ilanından sonra başkent hangi şehir olmuştur?", opts: ["Ankara", "İstanbul", "Edirne", "Sivas"], ans: 0 },
+            { q: "Eğitimde birliği sağlayan kanun hangisidir?", opts: ["Tevhid-i Tedrisat Kanunu", "Soyadı Kanunu", "Kabotaj Kanunu", "Hıfzıssıhha Kanunu"], ans: 0 },
+            { q: "Tevhid-i Tedrisat Kanunu hangi tarihte kabul edilmiştir?", opts: ["3 Mart 1924", "29 Ekim 1923", "1 Kasım 1928", "17 Şubat 1926"], ans: 0 },
+            { q: "Yeni Türk Harfleri hangi yılda kabul edilmiştir?", opts: ["1928", "1923", "1925", "1934"], ans: 0 },
+            { q: "Harf İnkılabı sonrasında Atatürk'e hangi unvan verilmiştir?", opts: ["Başöğretmen", "Başkomutan", "Gazi", "Mareşal"], ans: 0 },
+            { q: "Millet Mektepleri hangi inkılabın yaygınlaştırılması için açılmıştır?", opts: ["Yeni Türk Harflerinin öğretilmesi", "Demiryolu yapımı", "Bankacılık sistemi", "Askerlik süresi"], ans: 0 },
+            { q: "Türk Dil Kurumu (TDK) hangi alanda çalışmalar yapmak üzere kurulmuştur?", opts: ["Türk dili", "Denizcilik", "Madencilik", "Havacılık"], ans: 0 },
+            { q: "Türk Tarih Kurumu (TTK) hangi amaçla kurulmuştur?", opts: ["Milli tarihi bilimsel olarak araştırmak", "Demiryolu inşa etmek", "Bankacılığı düzenlemek", "Gümrük vergisi toplamak"], ans: 0 },
+            { q: "Kadınlara milletvekili seçme ve seçilme hakkı hangi yılda verilmiştir?", opts: ["1934", "1920", "1923", "1926"], ans: 0 },
+            { q: "Türk kadınlarına belediye seçimlerinde seçme ve seçilme hakkı hangi yılda tanınmıştır?", opts: ["1930", "1920", "1924", "1938"], ans: 0 },
+            { q: "Türk Medeni Kanunu hangi alanda toplumsal eşitlik ve hukuk birliği sağlamıştır?", opts: ["Aile, miras ve medeni haklar", "Askeri ceza hukuku", "Deniz ticaret hukuku", "Gümrük mevzuatı"], ans: 0 },
+            { q: "Türk Medeni Kanunu hangi yılda kabul edilmiştir?", opts: ["1926", "1921", "1932", "1936"], ans: 0 },
+            { q: "Türk karasularında gemi işletme hakkını Türk vatandaşlarına veren kanun hangisidir?", opts: ["Kabotaj Kanunu", "Soyadı Kanunu", "Hafta Tatili Kanunu", "Takrir-i Sükun Kanunu"], ans: 0 },
+            { q: "Kabotaj Kanunu hangi yılda yürürlüğe girmiştir?", opts: ["1926", "1920", "1923", "1935"], ans: 0 },
+            { q: "Soyadı Kanunu ne zaman kabul edilmiştir?", opts: ["1934", "1922", "1925", "1928"], ans: 0 },
+            { q: "TBMM tarafından Mustafa Kemal'e 'Atatürk' soyadı hangi kanunla verilmiştir?", opts: ["Soyadı Kanunu (1934)", "Medeni Kanun (1926)", "Tevhid-i Tedrisat (1924)", "Kabotaj Kanunu (1926)"], ans: 0 },
+            { q: "Cumhuriyetin 10. yılı hangi yılda kutlanmıştır?", opts: ["1933", "1930", "1935", "1938"], ans: 0 },
+            { q: "Onuncu Yıl Nutku'nu Atatürk nerede okumuştur?", opts: ["Ankara Hipodromu'nda", "Dolmabahçe Sarayı'nda", "Sivas Kongre Binası'nda", "Çanakkale Şehitliği'nde"], ans: 0 },
+            { q: "Türkiye'nin ilk Cumhuriyet dönemindeki siyasi partisi hangisidir?", opts: ["Cumhuriyet Halk Fırkası", "Terakkiperver Cumhuriyet Fırkası", "Serbest Cumhuriyet Fırkası", "Demokrat Parti"], ans: 0 },
+            { q: "Ankara'da kurulan ve Cumhuriyetin ilk yükseköğretim kurumlarından olan hukuk okulu hangisidir?", opts: ["Ankara Adliye Hukuk Mektebi", "İTÜ Maden Fakültesi", "Boğaziçi Üniversitesi", "Ege Üniversitesi"], ans: 0 },
+            { q: "Uluslararası saat, takvim ve uzunluk ölçülerine geçişin temel amacı nedir?", opts: ["Çağdaş dünya ile ekonomik ve ticari uyumu sağlamak", "Tarihi eserleri değiştirmek", "Spor kurallarını kaldırmak", "Şehir isimlerini silmek"], ans: 0 },
+            { q: "Harf İnkılabı ile birlikte hangi alfabeye geçilmiştir?", opts: ["Yeni Türk Alfabesi (Latin kökenli)", "Kiril Alfabesi", "Yunan Alfabesi", "İbrani Alfabesi"], ans: 0 },
+
+            // 76 - 100: Atatürk İlkeleri
+            { q: "Atatürk ilkelerinden hangisi 'egemenliğin millete ait olması' ile doğrudan ilgilidir?", opts: ["Cumhuriyetçilik", "Devletçilik", "Laiklik", "İnkılapçılık"], ans: 0 },
+            { q: "Atatürk ilkelerinden hangisi 'din ve devlet işlerinin ayrılığı ile akıl ve bilimi' esas alır?", opts: ["Laiklik", "Milliyetçilik", "Halkçılık", "Devletçilik"], ans: 0 },
+            { q: "Atatürk ilkelerinden hangisi 'kanun önünde eşitliği ve halkın refahını' vurgular?", opts: ["Halkçılık", "Devletçilik", "Cumhuriyetçilik", "Milliyetçilik"], ans: 0 },
+            { q: "Atatürk ilkelerinden hangisi 'çağın gereklerine göre sürekli yenilenmeyi ve gelişmeyi' ifade eder?", opts: ["İnkılapçılık", "Halkçılık", "Milliyetçilik", "Cumhuriyetçilik"], ans: 0 },
+            { q: "Ekonomik kalkınmada devletin yatırımlara öncülük etmesini ifade eden ilke hangisidir?", opts: ["Devletçilik", "Laiklik", "Cumhuriyetçilik", "Halkçılık"], ans: 0 },
+            { q: "Atatürk milliyetçiliği hangi temele dayanır?", opts: ["Ortak tarih, kültür ve birlikte yaşama iradesine", "Irk üstünlüğüne", "Sınır genişletmeye", "Dışa kapanmaya"], ans: 0 },
+            { q: "Altı ok olarak bilinen Atatürk ilkeleri kaç tanedir?", opts: ["6", "4", "5", "8"], ans: 0 },
+            { q: "Seçme ve seçilme hakkının tüm yurttaşlara tanınması en çok hangi ilkeyle ilişkilidir?", opts: ["Cumhuriyetçilik", "Devletçilik", "İnkılapçılık", "Laiklik"], ans: 0 },
+            { q: "İmtiyazsız, sınıfsız kaynaşmış bir toplum hedefi hangi ilkenin gereğidir?", opts: ["Halkçılık", "Devletçilik", "Laiklik", "İnkılapçılık"], ans: 0 },
+            { q: "Bilim ve teknolojideki gelişmelere göre kurumların sürekli güncellenmesi hangi ilkedir?", opts: ["İnkılapçılık", "Halkçılık", "Cumhuriyetçilik", "Milliyetçilik"], ans: 0 },
+            { q: "Devletçilik ilkesi Cumhuriyetin ilk yıllarında hangi ihtiyaca yanıt vermiştir?", opts: ["Sermaye birikiminin az olduğu dönemde sanayi ve altyapıyı kurmaya", "Orduyu terhis etmeye", "Okulları kapatmaya", "Tarımı durdurmaya"], ans: 0 },
+            { q: "Vicdan ve ibadet özgürlüğünün anayasal güvence altına alınması hangi ilkeyle bağlantılıdır?", opts: ["Laiklik", "Devletçilik", "Cumhuriyetçilik", "İnkılapçılık"], ans: 0 },
+            { q: "Kadın erkek eşitliğinin hukuk ve toplumsal yaşamda sağlanması hangi ilkelerle örtüşür?", opts: ["Halkçılık ve Cumhuriyetçilik", "Devletçilik ve Milliyetçilik", "Yalnızca Devletçilik", "Hiçbiri"], ans: 0 },
+            { q: "Atatürk ilkeleri ne zaman Türk Anayasası'na girmiştir?", opts: ["1937", "1920", "1921", "1924"], ans: 0 },
+            { q: "Dil ve tarih araştırmalarının ulusal kimliği bilimsel temelde güçlendirmesi hangi ilkeyle ilgilidir?", opts: ["Milliyetçilik", "Devletçilik", "Laiklik", "Halkçılık"], ans: 0 },
+            { q: "Eğitimde fırsat eşitliği ve yaygın halk eğitimi hangi ilkeyi destekler?", opts: ["Halkçılık", "Devletçilik", "Laiklik", "İnkılapçılık"], ans: 0 },
+            { q: "İnkılapçılık ilkesi inkılapların nasıl korunmasını öngörür?", opts: ["Durağanlaşmadan çağın ötesine taşıyarak yaşatmayı", "Eskiye dönmeyi", "Değişime kapanmayı", "Unutulmasını"], ans: 0 },
+            { q: "Cumhuriyet rejiminin özünde hangi yönetim anlayışı yer alır?", opts: ["Halkın kendi yöneticilerini seçmesi", "Tek kişinin ömür boyu yönetimi", "Ayrıcalıklı bir zümre yönetimi", "Dış vesayet"], ans: 0 },
+            { q: "Laiklik ilkesinin toplumsal barışa katkısı nedir?", opts: ["Farklı inanç ve düşüncedeki yurttaşların eşit ve huzurlu yaşaması", "Tek tip düşünce dayatması", "Yargı bağımsızlığının kalkması", "Eğitimin bölünmesi"], ans: 0 },
+            { q: "Atatürk ilkelerinin birbirinden ayrı düşünülememesinin sebebi nedir?", opts: ["Birbirini tamamlayan bütünleşik bir çağdaşlaşma sistemi oluşturmaları", "Çelişkili olmaları", "Farklı yüzyıllarda ortaya çıkmaları", "Sadece askeri kurallar olmaları"], ans: 0 },
+            { q: "Sümerbank ve Etibank gibi kuruluşların açılması hangi ilkenin uygulamasıdır?", opts: ["Devletçilik", "Laiklik", "Cumhuriyetçilik", "Halkçılık"], ans: 0 },
+            { q: "Millet egemenliğinin kurumsal simgesi olan Türkiye Büyük Millet Meclisi hangi ilkeyi yansıtır?", opts: ["Cumhuriyetçilik", "Devletçilik", "İnkılapçılık", "Laiklik"], ans: 0 },
+            { q: "Hiçbir aileye, kişiye veya gruba unvan ve ayrıcalık tanınmaması hangi ilkeyle ilgilidir?", opts: ["Halkçılık", "Devletçilik", "Laiklik", "İnkılapçılık"], ans: 0 },
+            { q: "Milli kültürün çağdaş medeniyet seviyesinin üzerine çıkarılması hangi hedefler arasındadır?", opts: ["Milliyetçilik ve İnkılapçılık", "İçe kapanma", "Geri kalmışlık", "Bölünme"], ans: 0 },
+            { q: "Hukuk kurallarının akıl ve toplum ihtiyaçlarına göre düzenlenmesi hangi ilkeyle ilişkilidir?", opts: ["Laiklik ve İnkılapçılık", "Saltanat", "Ayrıcalık", "Kural tanımazlık"], ans: 0 },
+
+            // 101 - 120: Sözler, Eğitim, Vefat ve Miras
+            { q: "'Yurtta sulh, cihanda sulh' sözü hangi anlayışı yansıtır?", opts: ["Barışçıl dış politika", "Sömürgecilik", "İçe kapanma", "Sınır genişletme"], ans: 0 },
+            { q: "'Hayatta en hakiki mürşit ilimdir, fendir.' sözünde ne vurgulanır?", opts: ["Bilim ve aklın rehberliği", "Sadece şans", "Sadece gelenek", "Dış müdahale"], ans: 0 },
+            { q: "Atatürk'ün 'Nutuk' adlı eseri hangi dönemi kapsar?", opts: ["1919 - 1927 yılları arası", "1881 - 1900 yılları arası", "1938 - 1950 yılları arası", "1908 - 1912 yılları arası"], ans: 0 },
+            { q: "Atatürk 'Nutuk'u nerede ve ne zaman okumuştur?", opts: ["TBMM'de, Ekim 1927'de", "Selanik'te, 1908'de", "Çanakkale'de, 1915'te", "İzmir'de, 1919'da"], ans: 0 },
+            { q: "Atatürk hangi tarihte hayata gözlerini yummuştur?", opts: ["10 Kasım 1938", "29 Ekim 1923", "19 Mayıs 1919", "23 Nisan 1920"], ans: 0 },
+            { q: "Atatürk vefat ettiğinde nerede bulunuyordu?", opts: ["Dolmabahçe Sarayı (İstanbul)", "Çankaya Köşkü", "Sivas Kongre Binası", "Bursa Köşkü"], ans: 0 },
+            { q: "Atatürk'ün ebedi istirahatgahı hangi şehirdedir?", opts: ["Ankara (Anıtkabir)", "İstanbul", "İzmir", "Bursa"], ans: 0 },
+            { q: "10 Kasım günleri saat kaçta saygı duruşunda bulunulur?", opts: ["09.05", "08.00", "10.00", "12.00"], ans: 0 },
+            { q: "Atatürk 'Gençliğe Hitabe'de gençlere hangi görevi emanet eder?", opts: ["Türk İstiklalini ve Cumhuriyeti korumak ve müdafaa etmek", "Sadece spor yapmak", "Yurt dışına yerleşmek", "Tarihi unutmak"], ans: 0 },
+            { q: "Atatürk'ün 'Öğretmenler! Yeni nesil sizin eseriniz olacaktır.' sözü hangi alana verdiği önemi gösterir?", opts: ["Eğitim ve öğretmenlere", "Denizciliğe", "Madenciliğe", "Tarım kredilerine"], ans: 0 },
+            { q: "Atatürk 'Bütün ümidim gençliktedir.' sözüyle kime güvendiğini ifade etmiştir?", opts: ["Gençliğe", "Dış yardımlara", "Eski kurumlara", "Şansa"], ans: 0 },
+            { q: "Atatürk'ün 'Ne mutlu Türküm diyene' sözü neyi ifade eder?", opts: ["Vatan ve yurttaşlık bilincini ve onurunu", "Dışlayıcılığı", "Sınır savaşını", "Bölünmeyi"], ans: 0 },
+            { q: "Atatürk'ün 'Egemenlik kayıtsız şartsız milletindir' sözü hangi dönemin temel ilkesidir?", opts: ["TBMM ve Cumhuriyet döneminin", "Osmanlı kuruluş döneminin", "Haçlı seferleri döneminin", "Feodal dönemin"], ans: 0 },
+            { q: "'Bir millet irfan ordusuna malik olmadıkça...' sözünde 'irfan ordusu' neyi ifade eder?", opts: ["Eğitim ve bilimle yetişmiş aydın ve öğretmen kadrosunu", "Sadece süvari birliğini", "Sadece donanmayı", "Ticaret gemilerini"], ans: 0 },
+            { q: "Atatürk'ün 'Benim naçiz vücudum elbet bir gün toprak olacaktır...' sözü hangi düşünceyi öne çıkarır?", opts: ["Türkiye Cumhuriyeti'nin kalıcılığını", "Kişisel makamların önemini", "Dış yardım beklentisini", "Geçiciliği"], ans: 0 },
+            { q: "'Tarih yazmak, tarih yapmak kadar mühimdir.' sözü hangi kuruma hitaben söylenmiştir?", opts: ["Türk Tarih Kurumu", "Merkez Bankası", "Devlet Demiryolları", "Orman Genel Müdürlüğü"], ans: 0 },
+            { q: "Atatürk'ün 'Beni görmek demek mutlaka yüzümü görmek değildir...' sözü neyi vurgular?", opts: ["Fikirlerini ve duygularını anlamayı ve yaşatmayı", "Sadece fotoğraf sergilerini", "Törenleri", "Geçmişe takılı kalmayı"], ans: 0 },
+            { q: "Atatürk'ün naaşı Anıtkabir'e ne zaman nakledilmiştir?", opts: ["10 Kasım 1953", "10 Kasım 1938", "29 Ekim 1923", "23 Nisan 1940"], ans: 0 },
+            { q: "Anıtkabir'in mimarları kimlerdir?", opts: ["Prof. Emin Onat ve Doç. Orhan Arda", "Mimar Sinan", "Vedat Tek", "Mimar Kemaleddin"], ans: 0 },
+            { q: "Atatürk'ün 'Sanatsız kalan bir milletin hayat damarlarından biri kopmuş demektir.' sözü neyi anlatır?", opts: ["Sanatın millet hayatındaki vazgeçilmez yerini", "Sanatın gereksizliğini", "Sadece savaşın önemini", "Bilimin reddini"], ans: 0 }
+        ];
+
+        /* ==========================================================================
+           DOM RENDER VE ETKİLEŞİM MANTIĞI
+           ========================================================================== */
+        const timelineContainer = document.getElementById('timeline-container');
+
+        function renderTimeline(filter = 'all') {
+            const filtered = filter === 'all' ? timelineData : timelineData.filter(item => item.category === filter);
+
+            timelineContainer.innerHTML = filtered.map((item) => {
+                const originalIndex = timelineData.findIndex(d => d.year === item.year && d.title === item.title);
+                const drawerId = `card-drawer-${originalIndex}`;
+                const caretId = `card-caret-${originalIndex}`;
+                const statusId = `card-status-${originalIndex}`;
+
+                const sourcesHtml = item.sources.map(src => `
+                    <a href="${src.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-950 border border-gold-500/35 text-gold-300 hover:bg-gold-500 hover:text-navy-950 text-xs sm:text-sm font-medium transition-colors">
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                        <span>${src.name}</span>
+                    </a>
+                `).join('');
+
+                return `
+                    <article class="reveal bg-navy-900/90 border-2 border-gold-500/25 rounded-3xl overflow-hidden shadow-2xl hover:border-gold-400/60 transition-all duration-300 group">
+                        <div class="grid grid-cols-1 lg:grid-cols-12">
+                            <!-- Sol: Tarih + Fotoğraf -->
+                            <div class="lg:col-span-5 bg-navy-950/90 border-b lg:border-b-0 lg:border-r border-gold-500/25 p-5 sm:p-7 flex flex-col justify-between">
+                                <div>
+                                    <div class="flex items-center justify-between gap-2 mb-4">
+                                        <span class="px-4 py-1.5 rounded-xl bg-gold-500 text-navy-950 font-display font-bold text-lg tracking-wider shadow-md">
+                                            ${item.year}
+                                        </span>
+                                        <span class="text-xs font-semibold uppercase tracking-widest text-gold-400">
+                                            Tarihi Kare
+                                        </span>
+                                    </div>
+
+                                    <div class="rounded-2xl overflow-hidden border border-gold-500/35 bg-black aspect-[4/3] relative">
+                                        <img
+                                            src="${item.image}"
+                                            alt="${item.imageCaption}"
+                                            loading="lazy"
+                                            class="w-full h-full object-cover historical-photo"
+                                            onerror="handleImageFallback(this, '${item.year} - ${item.imageCaption.replace(/'/g, "\\'")}', '${item.fallbackFile || ''}')"
+                                        >
+                                    </div>
+
+                                    <p class="mt-3 text-xs sm:text-sm text-cream-200/80 flex items-center gap-2 font-medium">
+                                        <i class="fa-solid fa-camera-retro text-gold-400 shrink-0"></i>
+                                        <span>${item.imageCaption}</span>
+                                    </p>
+                                </div>
+
+                                <div class="mt-5 pt-4 border-t border-gold-500/20">
+                                    <button onclick="openSlideMode(${originalIndex})" class="smartboard-btn w-full px-5 py-3 rounded-xl bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/40 font-bold text-sm transition-all flex items-center justify-center gap-2.5">
+                                        <i class="fa-solid fa-expand"></i>
+                                        <span>Slaytta Tam Ekran Aç</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Sağ: Kısa Özet (Açık) + Detay Çentiği (Varsayılan Kapalı) -->
+                            <div class="lg:col-span-7 p-6 sm:p-8 lg:p-10 flex flex-col justify-center space-y-5">
+                                <div>
+                                    <span class="text-xs sm:text-sm font-semibold text-gold-400 uppercase tracking-wider block mb-1">
+                                        <i class="fa-solid fa-location-dot mr-1.5"></i>${item.subtitle}
+                                    </span>
+                                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-cream-50 leading-snug">
+                                        ${item.title}
+                                    </h3>
+                                </div>
+
+                                <!-- Kısa Özet -->
+                                <div class="bg-navy-800/75 border-l-4 border-gold-400 rounded-r-xl p-4 sm:p-5">
+                                    <span class="text-[11px] uppercase tracking-widest text-gold-400 font-bold block mb-1">Kısa Özet</span>
+                                    <p class="text-cream-50 text-base sm:text-lg leading-relaxed font-medium">
+                                        ${item.shortDescription}
+                                    </p>
+                                </div>
+
+                                <!-- Tek Çentikle Açılıp Kapanan Detay, Kaynak ve Okul Sözü -->
+                                <div class="bg-navy-950/75 border border-gold-500/30 rounded-2xl overflow-hidden">
+                                    <button type="button" onclick="toggleCardDetail('${drawerId}', '${caretId}', '${statusId}')" aria-expanded="false" class="smartboard-btn w-full px-4 sm:px-5 py-3.5 flex items-center justify-between gap-3 text-left bg-navy-800/60 hover:bg-navy-800 transition-colors">
+                                        <span class="font-bold text-gold-300 text-sm sm:text-base flex items-center gap-2.5">
+                                            <i id="${caretId}" class="fa-solid fa-caret-right text-gold-400 text-lg transition-transform duration-300"></i>
+                                            <span>Detaylı Açıklama, Kaynak ve Okul/Eğitim Sözü</span>
+                                        </span>
+                                        <span id="${statusId}" class="text-xs font-semibold px-3 py-1 rounded-full bg-navy-950 border border-gold-500/30 text-cream-200 shrink-0">
+                                            Kapalı
+                                        </span>
+                                    </button>
+
+                                    <div id="${drawerId}" class="detail-drawer">
+                                        <div class="detail-drawer-inner">
+                                            <div class="p-4 sm:p-6 space-y-5 border-t border-gold-500/20">
+                                                <div>
+                                                    <span class="text-xs uppercase tracking-widest text-gold-300 font-bold flex items-center gap-2 mb-2">
+                                                        <i class="fa-solid fa-book-open text-gold-400"></i>
+                                                        <span>Detaylı Tarihsel Açıklama</span>
+                                                    </span>
+                                                    <p class="text-cream-100/95 text-sm sm:text-base leading-relaxed">
+                                                        ${item.longDescription}
+                                                    </p>
+                                                </div>
+
+                                                <div>
+                                                    <span class="text-xs font-bold uppercase tracking-wider text-cream-200/75 block mb-2">
+                                                        <i class="fa-solid fa-link text-gold-400 mr-1.5"></i>Kaynak Bağlantıları:
+                                                    </span>
+                                                    <div class="flex flex-wrap gap-2">
+                                                        ${sourcesHtml}
+                                                    </div>
+                                                </div>
+
+                                                <div class="bg-gradient-to-r from-gold-500/15 via-navy-800/80 to-navy-900 border border-gold-400/50 rounded-2xl p-4">
+                                                    <div class="flex items-start gap-3">
+                                                        <i class="fa-solid fa-graduation-cap text-gold-400 text-xl mt-0.5 shrink-0"></i>
+                                                        <div>
+                                                            <span class="text-[11px] uppercase tracking-widest text-gold-300 font-bold block mb-1">
+                                                                Atatürk'ün Okul ve Eğitim Sözü
+                                                            </span>
+                                                            <p class="font-serif italic text-cream-50 text-sm sm:text-base leading-relaxed">
+                                                                "${item.eduQuote}"
+                                                            </p>
+                                                            <span class="text-xs text-gold-400 font-semibold mt-1 block">
+                                                                — ${item.eduQuoteSource}
+                                                            </span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+
+            handleScrollReveal();
+        }
+
+        window.toggleCardDetail = function(drawerId, caretId, statusId) {
+            const drawer = document.getElementById(drawerId);
+            const caret = document.getElementById(caretId);
+            const status = document.getElementById(statusId);
+            if (!drawer) return;
+            const isOpen = drawer.classList.toggle('open');
+            if (caret) caret.style.transform = isOpen ? 'rotate(90deg)' : 'rotate(0deg)';
+            if (status) {
+                status.textContent = isOpen ? 'Açık' : 'Kapalı';
+                status.className = isOpen
+                    ? 'text-xs font-bold px-3 py-1 rounded-full bg-gold-500 text-navy-950 shrink-0'
+                    : 'text-xs font-semibold px-3 py-1 rounded-full bg-navy-950 border border-gold-500/30 text-cream-200 shrink-0';
+            }
+        };
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('active', 'bg-gold-500', 'text-navy-950', 'font-bold');
+                    b.classList.add('bg-navy-800', 'text-cream-100', 'border', 'border-gold-500/30', 'font-semibold');
+                });
+                btn.classList.remove('bg-navy-800', 'text-cream-100', 'border', 'border-gold-500/30', 'font-semibold');
+                btn.classList.add('active', 'bg-gold-500', 'text-navy-950', 'font-bold');
+                renderTimeline(btn.dataset.filter);
+            });
+        });
+
+        /* ==========================================================================
+           GALERİ & LIGHTBOX
+           ========================================================================== */
+        const galleryGrid = document.getElementById('gallery-grid');
+        const lightboxModal = document.getElementById('lightbox-modal');
+        const lightboxImg = document.getElementById('lightbox-img');
+        let currentFilteredGallery = [...galleryData];
+        let currentLightboxIndex = 0;
+
+        function renderGallery(category = 'all') {
+            currentFilteredGallery = category === 'all' ? [...galleryData] : galleryData.filter(g => g.category === category);
+            galleryGrid.innerHTML = currentFilteredGallery.map((photo, index) => `
+                <div onclick="openLightbox(${index})" class="cursor-pointer group bg-navy-900 border-2 border-gold-500/25 rounded-2xl overflow-hidden shadow-xl hover:border-gold-400/70 transition-all flex flex-col justify-between">
+                    <div class="relative aspect-[4/3] bg-black overflow-hidden">
+                        <img
+                            src="${photo.image}"
+                            alt="${photo.title}"
+                            loading="lazy"
+                            class="w-full h-full object-cover historical-photo"
+                            onerror="handleImageFallback(this, '${photo.date} - ${photo.title.replace(/'/g, "\\'")}', '${photo.fallbackFile || ''}')"
+                        >
+                        <span class="absolute top-3 left-3 px-3.5 py-1 rounded-lg bg-navy-950/90 border border-gold-400/60 text-gold-300 font-display font-bold text-sm">
+                            ${photo.date}
+                        </span>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs text-gold-400 font-semibold uppercase tracking-wider block mb-1">
+                            <i class="fa-solid fa-location-dot mr-1"></i>${photo.location}
+                        </span>
+                        <h3 class="font-serif text-lg sm:text-xl font-bold text-cream-50 group-hover:text-gold-300 transition-colors">
+                            ${photo.title}
+                        </h3>
+                        <p class="text-cream-200/80 text-sm mt-2">
+                            ${photo.description}
+                        </p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function updateLightboxContent() {
+            const photo = currentFilteredGallery[currentLightboxIndex];
+            if (!photo) return;
+            lightboxImg.dataset.fallbackTried = "";
+            lightboxImg.src = photo.image;
+            lightboxImg.alt = photo.title;
+            lightboxImg.onerror = () => handleImageFallback(lightboxImg, `${photo.date} - ${photo.title}`, photo.fallbackFile);
+            document.getElementById('lightbox-date').textContent = photo.date;
+            document.getElementById('lightbox-title').textContent = photo.title;
+            document.getElementById('lightbox-desc').textContent = photo.description;
+            document.getElementById('lightbox-location').innerHTML = `<i class="fa-solid fa-location-dot text-gold-400 mr-1.5"></i>${photo.location}`;
+            document.getElementById('lightbox-index').textContent = `${currentLightboxIndex + 1} / ${currentFilteredGallery.length}`;
+        }
+
+        window.openLightbox = function(index) {
+            currentLightboxIndex = index;
+            updateLightboxContent();
+            lightboxModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        };
+
+        function closeLightbox() {
+            lightboxModal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('close-lightbox').addEventListener('click', closeLightbox);
+        lightboxModal.addEventListener('click', (e) => { if (e.target === lightboxModal) closeLightbox(); });
+        document.getElementById('lb-prev').addEventListener('click', () => {
+            currentLightboxIndex = (currentLightboxIndex - 1 + currentFilteredGallery.length) % currentFilteredGallery.length;
+            updateLightboxContent();
+        });
+        document.getElementById('lb-next').addEventListener('click', () => {
+            currentLightboxIndex = (currentLightboxIndex + 1) % currentFilteredGallery.length;
+            updateLightboxContent();
+        });
+
+        document.querySelectorAll('.gal-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.gal-btn').forEach(b => {
+                    b.classList.remove('active', 'bg-gold-500', 'text-navy-950', 'font-bold');
+                    b.classList.add('bg-navy-800', 'text-cream-100', 'border', 'border-gold-500/30', 'font-semibold');
+                });
+                btn.classList.remove('bg-navy-800', 'text-cream-100', 'border', 'border-gold-500/30', 'font-semibold');
+                btn.classList.add('active', 'bg-gold-500', 'text-navy-950', 'font-bold');
+                renderGallery(btn.dataset.cat);
+            });
+        });
+
+        /* ==========================================================================
+           AKILLI TAHTA SLAYT MODU (DETAY ÇENTİĞİ HER GEÇİŞTE VARSAYILAN KAPALI)
+           ========================================================================== */
+        const slideModeModal = document.getElementById('slide-mode-modal');
+        const slideImg = document.getElementById('slide-img');
+        const slideDetailDrawer = document.getElementById('slide-detail-drawer');
+        const slideDetailCaret = document.getElementById('slide-detail-caret');
+        const slideDetailStatus = document.getElementById('slide-detail-status');
+        let currentSlideIndex = 0;
+
+        function resetSlideDetailDrawer() {
+            slideDetailDrawer.classList.remove('open');
+            slideDetailCaret.style.transform = 'rotate(0deg)';
+            slideDetailStatus.textContent = 'Kapalı';
+            slideDetailStatus.className = 'text-xs font-semibold px-3 py-1 rounded-full bg-navy-950 border border-gold-500/30 text-cream-200';
+        }
+
+        document.getElementById('slide-detail-toggle').addEventListener('click', () => {
+            const isOpen = slideDetailDrawer.classList.toggle('open');
+            slideDetailCaret.style.transform = isOpen ? 'rotate(90deg)' : 'rotate(0deg)';
+            slideDetailStatus.textContent = isOpen ? 'Açık' : 'Kapalı';
+            slideDetailStatus.className = isOpen
+                ? 'text-xs font-bold px-3 py-1 rounded-full bg-gold-500 text-navy-950'
+                : 'text-xs font-semibold px-3 py-1 rounded-full bg-navy-950 border border-gold-500/30 text-cream-200';
+        });
+
+        function renderSlideDots() {
+            document.getElementById('slide-dots').innerHTML = timelineData.map((item, idx) => `
+                <button onclick="goToSlide(${idx})" class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${idx === currentSlideIndex ? 'bg-gold-500 text-navy-950 scale-105' : 'bg-navy-800 text-cream-200 hover:bg-navy-700 border border-gold-500/25'}">
+                    ${item.year}
+                </button>
+            `).join('');
+        }
+
+        function updateSlideContent() {
+            const item = timelineData[currentSlideIndex];
+            if (!item) return;
+            resetSlideDetailDrawer();
+
+            slideImg.dataset.fallbackTried = "";
+            slideImg.src = item.image;
+            slideImg.alt = item.imageCaption;
+            slideImg.onerror = () => handleImageFallback(slideImg, `${item.year} - ${item.imageCaption}`, item.fallbackFile);
+
+            document.getElementById('slide-year-overlay').textContent = item.year;
+            document.getElementById('slide-img-caption').innerHTML = `<i class="fa-solid fa-camera-retro text-gold-400 mr-2"></i>${item.imageCaption}`;
+            document.getElementById('slide-year-badge').textContent = item.year;
+            document.getElementById('slide-title').textContent = item.title;
+            document.getElementById('slide-subtitle').textContent = item.subtitle;
+            document.getElementById('slide-short-desc').textContent = item.shortDescription;
+            document.getElementById('slide-long-desc').textContent = item.longDescription;
+
+            document.getElementById('slide-sources').innerHTML = `
+                <span class="text-gold-400 font-bold flex items-center gap-1.5"><i class="fa-solid fa-link"></i>Kaynaklar:</span>
+                ${item.sources.map(src => `
+                    <a href="${src.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-navy-800 border border-gold-500/35 text-gold-300 hover:bg-gold-500 hover:text-navy-950 font-medium transition-colors">
+                        <span>${src.name}</span><i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                `).join('')}
+            `;
+
+            document.getElementById('slide-edu-quote').textContent = `"${item.eduQuote}"`;
+            document.getElementById('slide-edu-quote-source').textContent = `— ${item.eduQuoteSource}`;
+            document.getElementById('slide-step-badge').textContent = `${currentSlideIndex + 1} / ${timelineData.length}`;
+            document.getElementById('slide-progress-bar').style.width = `${((currentSlideIndex + 1) / timelineData.length) * 100}%`;
+            renderSlideDots();
+        }
+
+        window.openSlideMode = function(startIndex = 0) {
+            currentSlideIndex = startIndex;
+            updateSlideContent();
+            slideModeModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        };
+
+        window.goToSlide = function(idx) {
+            currentSlideIndex = idx;
+            updateSlideContent();
+        };
+
+        function closeSlideMode() {
+            slideModeModal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('open-slide-mode-btn').addEventListener('click', () => openSlideMode(0));
+        document.getElementById('close-slide-mode').addEventListener('click', closeSlideMode);
+        document.getElementById('slide-prev-btn').addEventListener('click', () => {
+            currentSlideIndex = (currentSlideIndex - 1 + timelineData.length) % timelineData.length;
+            updateSlideContent();
+        });
+        document.getElementById('slide-next-btn').addEventListener('click', () => {
+            currentSlideIndex = (currentSlideIndex + 1) % timelineData.length;
+            updateSlideContent();
+        });
+
+        /* ==========================================================================
+           SOL ÜST 3 ÇİZGİ ÇEKME MENÜ, YAZI BOYUTU & TAM EKRAN
+           ========================================================================== */
+        const sideDrawer = document.getElementById('side-drawer');
+        const drawerBackdrop = document.getElementById('drawer-backdrop');
+
+        function openDrawer() {
+            drawerBackdrop.classList.remove('hidden');
+            requestAnimationFrame(() => sideDrawer.classList.remove('-translate-x-full'));
+        }
+        function closeDrawer() {
+            sideDrawer.classList.add('-translate-x-full');
+            setTimeout(() => drawerBackdrop.classList.add('hidden'), 280);
+        }
+
+        document.getElementById('open-drawer-btn').addEventListener('click', openDrawer);
+        document.getElementById('close-drawer-btn').addEventListener('click', closeDrawer);
+        drawerBackdrop.addEventListener('click', closeDrawer);
+        document.querySelectorAll('.drawer-nav-link').forEach(a => a.addEventListener('click', closeDrawer));
+        document.getElementById('drawer-start-quiz-btn').addEventListener('click', () => { closeDrawer(); openQuizModal(); });
+        document.getElementById('drawer-past-exams-btn').addEventListener('click', () => { closeDrawer(); openPastExamsModal(); });
+
+        let currentFontPercent = 100;
+        function updateRootFontSize(delta) {
+            currentFontPercent = Math.min(125, Math.max(90, currentFontPercent + delta));
+            document.documentElement.style.fontSize = `${currentFontPercent}%`;
+        }
+        document.getElementById('font-inc-btn').addEventListener('click', () => updateRootFontSize(5));
+        document.getElementById('font-dec-btn').addEventListener('click', () => updateRootFontSize(-5));
+
+        const fullscreenBtn = document.getElementById('fullscreen-btn');
+        const fullscreenIcon = document.getElementById('fullscreen-icon');
+        fullscreenBtn.addEventListener('click', () => {
+            if (!document.fullscreenElement) {
+                document.documentElement.requestFullscreen().catch(() => {});
+                fullscreenIcon.className = 'fa-solid fa-compress text-base';
+            } else {
+                document.exitFullscreen().catch(() => {});
+                fullscreenIcon.className = 'fa-solid fa-expand text-base';
+            }
+        });
+
+        /* ==========================================================================
+           İLKELER & UNUTULMAZ SÖZLER
+           ========================================================================== */
+        function renderPrinciples() {
+            document.getElementById('principles-grid').innerHTML = principlesData.map((p, idx) => `
+                <div class="bg-navy-900/80 border border-gold-500/20 rounded-2xl p-7 hover:border-gold-400/60 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                                <i class="fa-solid ${p.icon} text-xl"></i>
+                            </div>
+                            <span class="font-display text-2xl font-bold text-gold-500/25 group-hover:text-gold-500/50 transition-colors">0${idx + 1}</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-cream-50 mb-2">${p.title}</h3>
+                        <p class="text-gold-300/90 text-sm font-medium mb-3">${p.summary}</p>
+                        <p class="text-cream-200/75 text-sm leading-relaxed">${p.detail}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        let filteredQuotes = [...quotesData];
+        let currentQuoteIdx = 0;
+        const quoteTextEl = document.getElementById('quote-text');
+        const quoteContextEl = document.getElementById('quote-context');
+        const quoteCounterEl = document.getElementById('quote-counter');
+
+        function renderQuote() {
+            const q = filteredQuotes[currentQuoteIdx];
+            if (!q) return;
+            quoteTextEl.style.opacity = 0;
+            setTimeout(() => {
+                quoteTextEl.textContent = `"${q.text}"`;
+                quoteContextEl.textContent = `— ${q.context}`;
+                quoteCounterEl.textContent = `${currentQuoteIdx + 1} / ${filteredQuotes.length}`;
+                quoteTextEl.style.opacity = 1;
+            }, 160);
+        }
+
+        document.getElementById('prev-quote').addEventListener('click', () => {
+            currentQuoteIdx = (currentQuoteIdx - 1 + filteredQuotes.length) % filteredQuotes.length;
+            renderQuote();
+        });
+        document.getElementById('next-quote').addEventListener('click', () => {
+            currentQuoteIdx = (currentQuoteIdx + 1) % filteredQuotes.length;
+            renderQuote();
+        });
+
+        document.querySelectorAll('.qcat-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.qcat-btn').forEach(b => {
+                    b.classList.remove('bg-gold-500', 'text-navy-950', 'font-bold');
+                    b.classList.add('bg-navy-800', 'text-cream-200', 'border', 'border-gold-500/25', 'font-medium');
+                });
+                btn.classList.remove('bg-navy-800', 'text-cream-200', 'border', 'border-gold-500/25', 'font-medium');
+                btn.classList.add('bg-gold-500', 'text-navy-950', 'font-bold');
+                const cat = btn.dataset.qcat;
+                filteredQuotes = cat === 'all' ? [...quotesData] : quotesData.filter(q => q.category === cat);
+                currentQuoteIdx = 0;
+                renderQuote();
+            });
+        });
+
+        document.getElementById('copy-quote-btn').addEventListener('click', () => {
+            const q = filteredQuotes[currentQuoteIdx];
+            const tempInput = document.createElement('textarea');
+            tempInput.value = `"${q.text}" - Mustafa Kemal Atatürk`;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                const label = document.getElementById('copy-quote-label');
+                label.textContent = 'Kopyalandı!';
+                setTimeout(() => { label.textContent = 'Sözü Kopyala'; }, 2000);
+            } catch (err) {}
+            document.body.removeChild(tempInput);
+        });
+
+        /* ==========================================================================
+           SINAV SİSTEMİ (5 SORU x 20 PUAN = 100 PUAN) & ESKİ SINAVLARIM ARŞİVİ
+           ========================================================================== */
+        const EXAM_STORAGE_KEY = 'ataturk_past_exams_v1';
+        const SEEN_QUESTIONS_KEY = 'ataturk_seen_questions_v1';
+
+        let activeQuiz = {
+            questions: [],
+            answers: {},
+            submitted: false,
+            score: 0,
+            correctCount: 0,
+            title: '',
+            sentence: ''
+        };
+
+        function shuffleArray(arr) {
+            const copy = [...arr];
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [copy[i], copy[j]] = [copy[j], copy[i]];
+            }
+            return copy;
+        }
+
+        function pickFiveFreshQuestions() {
+            let seenIds = [];
+            try {
+                seenIds = JSON.parse(localStorage.getItem(SEEN_QUESTIONS_KEY) || '[]');
+            } catch (e) { seenIds = []; }
+
+            const indexed = questionBank.map((item, idx) => ({ ...item, id: idx }));
+            let unseen = indexed.filter(q => !seenIds.includes(q.id));
+            if (unseen.length < 5) {
+                const keepRecent = seenIds.slice(-10);
+                seenIds = keepRecent;
+                unseen = indexed.filter(q => !seenIds.includes(q.id));
+            }
+
+            const chosen = shuffleArray(unseen).slice(0, 5).map(q => {
+                const optionPairs = q.opts.map((text, idx) => ({ text, isCorrect: idx === q.ans }));
+                const shuffledOpts = shuffleArray(optionPairs);
+                return {
+                    id: q.id,
+                    question: q.q,
+                    options: shuffledOpts.map(o => o.text),
+                    correctIndex: shuffledOpts.findIndex(o => o.isCorrect)
+                };
+            });
+
+            const updatedSeen = [...new Set([...seenIds, ...chosen.map(c => c.id)])];
+            try {
+                localStorage.setItem(SEEN_QUESTIONS_KEY, JSON.stringify(updatedSeen));
+            } catch (e) {}
+
+            return chosen;
+        }
+
+        function getScoreEvaluation(correctCount) {
+            if (correctCount === 5) {
+                return {
+                    title: "Örnek Atatürkçü",
+                    sentence: "Tüm soruları eksiksiz yanıtlayarak 100 tam puan aldın! Cumhuriyet'in temel değerlerini, tarih bilincini ve Atatürk'ün çağdaş hedeflerini güçlü bir şekilde kavramış gerçek bir Örnek Atatürkçüsün."
+                };
+            }
+            if (correctCount === 4) {
+                return {
+                    title: "Güçlü Cumhuriyet Yolcusu",
+                    sentence: "4 soruyu doğru bilerek 80 puan elde ettin! Örnek Atatürkçü seviyesinin hemen bir kademe altında, sağlam bir tarih bilgisine sahip Güçlü bir Cumhuriyet Yolcususun; tek bir adımla zirveye ulaşabilirsin."
+                };
+            }
+            if (correctCount === 3) {
+                return {
+                    title: "Bilinçli Cumhuriyet Öğrencisi",
+                    sentence: "3 soruyu doğru bilerek 60 puan kazandın. Tarih kronolojisi ve inkılaplar konusunda iyi bir temelin var; küçük detayları da pekiştirerek çok daha yüksek seviyelere çıkabilirsin."
+                };
+            }
+            if (correctCount === 2) {
+                return {
+                    title: "Tarih Yolunda İlerleyen Genç",
+                    sentence: "2 soruyu doğru yanıtlayarak 40 puan aldın. Her yeni deneme yeni bir öğrenme adımıdır; kronoloji kartlarındaki kısa özet ve çentik detaylarını inceleyerek bir sonraki sınavda puanını artırabilirsin."
+                };
+            }
+            return {
+                title: "Yeni Başlayan Kaşif",
+                sentence: "Bu denemeden " + (correctCount * 20) + " puan aldın. Atatürk'ün hayatını ve Cumhuriyet tarihini keşfetmeye başladın; slayt modu ve kronoloji ile tekrar edip yeni sınavda çok daha iyi bir sonuç çıkarabilirsin."
+            };
+        }
+
+        function startNewQuizInstance() {
+            activeQuiz = {
+                questions: pickFiveFreshQuestions(),
+                answers: {},
+                submitted: false,
+                score: 0,
+                correctCount: 0,
+                title: '',
+                sentence: ''
+            };
+            renderQuizHosts();
+        }
+
+        window.selectQuizAnswer = function(qIdx, optIdx) {
+            if (activeQuiz.submitted) return;
+            activeQuiz.answers[qIdx] = optIdx;
+            renderQuizHosts();
+        };
+
+        window.submitActiveQuiz = function() {
+            if (activeQuiz.submitted) return;
+            let correct = 0;
+            activeQuiz.questions.forEach((q, idx) => {
+                if (activeQuiz.answers[idx] === q.correctIndex) correct++;
+            });
+            const score = correct * 20;
+            const evalResult = getScoreEvaluation(correct);
+
+            activeQuiz.submitted = true;
+            activeQuiz.correctCount = correct;
+            activeQuiz.score = score;
+            activeQuiz.title = evalResult.title;
+            activeQuiz.sentence = evalResult.sentence;
+
+            saveExamToHistory({
+                id: Date.now(),
+                dateText: new Date().toLocaleString('tr-TR'),
+                score,
+                correctCount: correct,
+                totalQuestions: 5,
+                title: evalResult.title,
+                sentence: evalResult.sentence,
+                items: activeQuiz.questions.map((q, idx) => ({
+                    question: q.question,
+                    selectedText: activeQuiz.answers[idx] !== undefined ? q.options[activeQuiz.answers[idx]] : "Boş Bırakıldı",
+                    correctText: q.options[q.correctIndex],
+                    isCorrect: activeQuiz.answers[idx] === q.correctIndex
+                }))
+            });
+
+            renderQuizHosts();
+            updateExamBadges();
+        };
+
+        function buildQuizMarkup() {
+            if (!activeQuiz.submitted) {
+                const answeredCount = Object.keys(activeQuiz.answers).length;
+                const questionsHtml = activeQuiz.questions.map((q, qIdx) => `
+                    <div class="bg-navy-900/90 border border-gold-500/25 rounded-2xl p-5 sm:p-6 space-y-3.5">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="px-3 py-1 rounded-lg bg-gold-500/15 border border-gold-400/40 text-gold-300 font-bold text-xs">
+                                SORU ${qIdx + 1} / 5 • 20 PUAN
+                            </span>
+                            <span class="text-xs text-cream-200/65">${activeQuiz.answers[qIdx] !== undefined ? 'İşaretlendi' : 'Seçim bekleniyor'}</span>
+                        </div>
+                        <h4 class="font-serif text-lg sm:text-xl font-bold text-cream-50 leading-snug">${q.question}</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+                            ${q.options.map((opt, oIdx) => {
+                                const selected = activeQuiz.answers[qIdx] === oIdx;
+                                const letter = ['A', 'B', 'C', 'D'][oIdx];
+                                return `
+                                    <button type="button" onclick="selectQuizAnswer(${qIdx}, ${oIdx})" class="smartboard-btn px-4 py-3 rounded-xl text-left text-sm font-medium border transition-all flex items-center gap-3 ${selected ? 'bg-gold-500 text-navy-950 border-gold-300 font-bold shadow-md' : 'bg-navy-800/80 text-cream-100 border-gold-500/20 hover:border-gold-400/60'}">
+                                        <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold shrink-0 ${selected ? 'bg-navy-950 text-gold-300' : 'bg-navy-950 text-gold-400'}">${letter}</span>
+                                        <span>${opt}</span>
+                                    </button>
+                                `;
+                            }).join('')}
+                        </div>
+                    </div>
+                `).join('');
+
+                return `
+                    <div class="space-y-5">
+                        ${questionsHtml}
+                        <div class="pt-3 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-gold-500/20">
+                            <span class="text-sm text-cream-200/80">
+                                Yanıtlanan: <strong class="text-gold-300">${answeredCount} / 5</strong> soru
+                            </span>
+                            <div class="flex flex-wrap gap-3 w-full sm:w-auto justify-end">
+                                <button type="button" onclick="startNewQuizInstance()" class="smartboard-btn px-5 py-3 rounded-xl bg-navy-800 border border-gold-500/35 text-cream-100 hover:text-gold-300 font-bold text-sm transition-colors">
+                                    <i class="fa-solid fa-shuffle mr-1.5"></i>Yeni 5 Soru Getir
+                                </button>
+                                <button type="button" onclick="submitActiveQuiz()" class="smartboard-btn px-7 py-3 rounded-xl bg-gradient-to-r from-gold-600 to-gold-500 text-navy-950 font-bold text-sm hover:from-gold-500 hover:to-gold-400 transition-all shadow-lg">
+                                    <i class="fa-solid fa-check-double mr-1.5"></i>Sınavı Bitir ve Puanla
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            const reviewHtml = activeQuiz.questions.map((q, idx) => {
+                const chosenIdx = activeQuiz.answers[idx];
+                const isCorrect = chosenIdx === q.correctIndex;
+                return `
+                    <div class="p-4 rounded-xl border ${isCorrect ? 'bg-emerald-950/35 border-emerald-500/40' : 'bg-red-950/35 border-red-500/40'} space-y-1.5">
+                        <div class="flex items-center justify-between text-xs font-bold">
+                            <span class="text-gold-300">SORU ${idx + 1}</span>
+                            <span class="${isCorrect ? 'text-emerald-300' : 'text-red-300'}">${isCorrect ? '+20 PUAN (DOĞRU)' : '0 PUAN (YANLIŞ)'}</span>
+                        </div>
+                        <p class="font-semibold text-cream-50 text-sm sm:text-base">${q.question}</p>
+                        <p class="text-xs sm:text-sm text-cream-200/85">Senin Cevabın: <strong>${chosenIdx !== undefined ? q.options[chosenIdx] : 'Boş'}</strong></p>
+                        ${!isCorrect ? `<p class="text-xs sm:text-sm text-emerald-300">Doğru Cevap: <strong>${q.options[q.correctIndex]}</strong></p>` : ''}
+                    </div>
+                `;
+            }).join('');
+
+            return `
+                <div class="space-y-6">
+                    <div class="bg-gradient-to-br from-navy-800 to-navy-950 border-2 border-gold-400 rounded-2xl p-6 sm:p-8 text-center shadow-xl">
+                        <span class="inline-block px-4 py-1 rounded-full bg-gold-500 text-navy-950 font-display font-bold text-sm uppercase tracking-wider mb-2">
+                            ${activeQuiz.title}
+                        </span>
+                        <div class="font-display text-4xl sm:text-6xl font-bold text-gold-300 my-2">
+                            ${activeQuiz.score} <span class="text-xl text-cream-200">/ 100 Puan</span>
+                        </div>
+                        <p class="text-sm text-gold-400 font-semibold mb-3">${activeQuiz.correctCount} / 5 Doğru Cevap</p>
+                        <p class="font-serif text-base sm:text-lg text-cream-50 max-w-2xl mx-auto leading-relaxed">
+                            "${activeQuiz.sentence}"
+                        </p>
+                    </div>
+
+                    <div class="space-y-3">${reviewHtml}</div>
+
+                    <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                        <button type="button" onclick="startNewQuizInstance()" class="smartboard-btn px-7 py-3.5 rounded-xl bg-gradient-to-r from-gold-600 to-gold-500 text-navy-950 font-bold text-sm hover:from-gold-500 hover:to-gold-400 transition-all shadow-lg flex items-center gap-2">
+                            <i class="fa-solid fa-rotate-right"></i>
+                            <span>Yeni Sınav Başlat (Farklı Sorular)</span>
+                        </button>
+                        <button type="button" onclick="openPastExamsModal()" class="smartboard-btn px-6 py-3.5 rounded-xl bg-navy-800 border border-gold-500/40 text-gold-300 font-bold text-sm hover:bg-navy-700 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                            <span>Eski Sınavlarımı Gör</span>
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderQuizHosts() {
+            const markup = buildQuizMarkup();
+            document.getElementById('inline-quiz-host').innerHTML = markup;
+            document.getElementById('modal-quiz-host').innerHTML = markup;
+        }
+
+        function getPastExams() {
+            try {
+                return JSON.parse(localStorage.getItem(EXAM_STORAGE_KEY) || '[]');
+            } catch (e) {
+                return [];
+            }
+        }
+
+        function saveExamToHistory(record) {
+            const list = getPastExams();
+            list.unshift(record);
+            try {
+                localStorage.setItem(EXAM_STORAGE_KEY, JSON.stringify(list.slice(0, 50)));
+            } catch (e) {}
+        }
+
+        function updateExamBadges() {
+            const count = getPastExams().length;
+            document.getElementById('drawer-exam-count').textContent = count;
+            document.getElementById('inline-exam-count').textContent = count;
+        }
+
+        function renderPastExamsList() {
+            const exams = getPastExams();
+            const host = document.getElementById('past-exams-list');
+            if (!exams.length) {
+                host.innerHTML = `
+                    <div class="text-center py-12 bg-navy-950/60 border border-gold-500/20 rounded-2xl">
+                        <i class="fa-solid fa-folder-open text-4xl text-gold-400/50 mb-3"></i>
+                        <p class="text-cream-100 font-semibold">Henüz kaydedilmiş eski bir sınav bulunmuyor.</p>
+                        <p class="text-cream-200/70 text-sm mt-1">Bir sınavı bitirdiğinde sonuçları ve soruları burada listelenir.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            host.innerHTML = exams.map((ex, idx) => `
+                <div class="bg-navy-950/90 border border-gold-500/30 rounded-2xl p-5 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-gold-500/15 pb-3">
+                        <div>
+                            <span class="text-xs font-mono text-cream-200/70 block">${ex.dateText}</span>
+                            <span class="font-serif text-lg font-bold text-gold-300">${ex.title}</span>
+                        </div>
+                        <div class="text-right">
+                            <span class="px-3.5 py-1 rounded-xl bg-gold-500 text-navy-950 font-display font-bold text-base">
+                                ${ex.score} / 100 PUAN
+                            </span>
+                            <span class="block text-xs text-cream-200/75 mt-1">${ex.correctCount} / ${ex.totalQuestions} Doğru</span>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-cream-100/90 italic">"${ex.sentence}"</p>
+                    <details class="bg-navy-900/80 rounded-xl border border-gold-500/20 p-3">
+                        <summary class="cursor-pointer text-xs font-bold text-gold-400">Bu Sınavdaki 5 Soruyu İncele (#${exams.length - idx})</summary>
+                        <div class="mt-3 space-y-2 text-xs">
+                            ${(ex.items || []).map((it, i) => `
+                                <div class="p-2.5 rounded-lg bg-navy-950 border border-gold-500/15">
+                                    <p class="font-semibold text-cream-50">${i + 1}. ${it.question}</p>
+                                    <p class="mt-1 ${it.isCorrect ? 'text-emerald-300' : 'text-red-300'}">Seçimin: ${it.selectedText} ${it.isCorrect ? '✓' : '✗'}</p>
+                                    ${!it.isCorrect ? `<p class="text-emerald-300">Doğru: ${it.correctText}</p>` : ''}
+                                </div>
+                            `).join('')}
+                        </div>
+                    </details>
+                </div>
+            `).join('');
+        }
+
+        window.openQuizModal = function() {
+            document.getElementById('quiz-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        };
+        function closeQuizModal() {
+            document.getElementById('quiz-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+        document.getElementById('close-quiz-modal').addEventListener('click', closeQuizModal);
+
+        window.openPastExamsModal = function() {
+            renderPastExamsList();
+            document.getElementById('past-exams-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        };
+        function closePastExamsModal() {
+            document.getElementById('past-exams-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+        document.getElementById('close-past-exams-modal').addEventListener('click', closePastExamsModal);
+        document.getElementById('clear-past-exams-btn').addEventListener('click', () => {
+            try { localStorage.removeItem(EXAM_STORAGE_KEY); } catch (e) {}
+            updateExamBadges();
+            renderPastExamsList();
+        });
+
+        // Klavye kısayolları
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeSlideMode();
+                closeLightbox();
+                closeQuizModal();
+                closePastExamsModal();
+                closeDrawer();
+            }
+            if (!slideModeModal.classList.contains('hidden')) {
+                if (e.key === 'ArrowLeft') {
+                    currentSlideIndex = (currentSlideIndex - 1 + timelineData.length) % timelineData.length;
+                    updateSlideContent();
+                }
+                if (e.key === 'ArrowRight') {
+                    currentSlideIndex = (currentSlideIndex + 1) % timelineData.length;
+                    updateSlideContent();
+                }
+            }
+        });
+
+        // Sayfa İçi Scroll Reveal
+        function handleScrollReveal() {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(el => {
+                const top = el.getBoundingClientRect().top;
+                if (top < window.innerHeight - 60) {
+                    el.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', handleScrollReveal, { passive: true });
+        window.addEventListener('DOMContentLoaded', () => {
+            renderTimeline('all');
+            renderGallery('all');
+            renderPrinciples();
+            renderQuote();
+            startNewQuizInstance();
+            updateExamBadges();
+            handleScrollReveal();
+        });
+    </script>
+</body>
+</html>
